@@ -22,6 +22,15 @@ python3 scripts/build_content.py --data-dir /path/to/adyatithi --limit 110
 python3 scripts/build_content.py --data-dir /path/to/adyatithi --all
 ```
 
+The script reads adyatithi's TOML entries, i.e. jyotisham/adyatithi up to b3f6ee0;
+adyatithi moved them to Hugo-style Markdown at 8ff2918 (its `content` branch, now the
+default), which the script does not read yet. Point `--data-dir` at a TOML checkout
+(`git -C <adyatithi> checkout b3f6ee0a4b1e30214cccbc6113d8da41d99f9c36`). Run against data it
+cannot read, or that would yield under half the current pages, it stops without writing
+anything (`--force` overrides the latter; `--dry-run` writes nothing). `python -m pytest
+scripts` tests it; the *Content check* workflow runs the tests, and weekly a dry run against
+adyatithi's default branch.
+
 Commit the resulting changes under `content/festivals/` — the GitHub Actions
 workflow just builds whatever is committed, it does not re-run the pipeline.
 

@@ -411,7 +411,12 @@ def parse_file(path: Path, data_dir: Path) -> dict | None:
     return record
 
 
-def build(data_dir: Path, limit: int | None):
+class SourceError(Exception):
+    """The data directory does not hold what this script can read: nothing is written."""
+
+
+def build(data_dir: Path, limit: int | None, out_dir: Path | None = None,
+          dry_run: bool = False, force: bool = False) -> int:
     candidates = []
     for root in INCLUDED_ROOTS:
         root_dir = data_dir / root
@@ -453,7 +458,27 @@ def build(data_dir: Path, limit: int | None):
 
     print(f"Selected {len(selected)} festivals for the site.")
 
-    out_dir = SITE_ROOT / "content" / "festivals"
+    out_dir = out_dir or SITE_ROOT / "content" / "festivals"
+    existing = len(list(out_dir.glob("*.md"))) if out_dir.exists() else 0
+    # Never replace the committed pages with (almost) nothing: the pages are deleted before the new
+    # ones are written, and the data dir may have changed shape under us. adyatithi moved its rules
+    # from *.toml to Hugo-style *.md (jyotisham/adyatithi 8ff2918, its content branch), which this
+    # script does not read: run against that, it parses no file at all.
+    if not candidates:
+        n_md = sum(1 for root in INCLUDED_ROOTS if (data_dir / root).exists()
+                   for p in (data_dir / root).rglob("*.md") if p.name not in ("_index.md", "README.md"))
+        raise SourceError(
+            f"no festival TOML parsed under {data_dir}"
+            + (f"; it has {n_md} Markdown festival files: adyatithi after its TOML -> Markdown move"
+               " (8ff2918), which this script does not read yet" if n_md else "")
+            + f". Left the {existing} existing pages alone.")
+    if existing and len(selected) < existing // 2 and not force:
+        raise SourceError(
+            f"would replace {existing} pages with {len(selected)}; pass --force if that is intended.")
+    if dry_run:
+        print(f"Dry run: would replace {existing} pages with {len(selected)}.")
+        return len(selected)
+
     out_dir.mkdir(parents=True, exist_ok=True)
     for f in out_dir.glob("*.md"):
         f.unlink()
@@ -532,6 +557,7 @@ def build(data_dir: Path, limit: int | None):
         (out_dir / f"{slug}.md").write_text("\n".join(lines), encoding="utf-8")
 
     print(f"Wrote {len(selected)} files to {out_dir}")
+    return len(selected)
 
 
 if __name__ == "__main__":
@@ -539,5 +565,10 @@ if __name__ == "__main__":
     ap.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
     ap.add_argument("--limit", type=int, default=110, help="cap on number of festivals; use --all to disable")
     ap.add_argument("--all", action="store_true", help="build the full dataset instead of a curated subset")
+    ap.add_argument("--dry-run", action="store_true", help="parse and select, but write nothing")
+    ap.add_argument("--force", action="store_true", help="write even if far fewer pages result than exist")
     args = ap.parse_args()
-    build(args.data_dir, None if args.all else args.limit)
+    try:
+        build(args.data_dir, None if args.all else args.limit, dry_run=args.dry_run, force=args.force)
+    except SourceError as e:
+        sys.exit(f"build_content: {e}")
