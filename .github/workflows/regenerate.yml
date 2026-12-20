@@ -1,7 +1,7 @@
 # Regenerates content/festivals/ from jyotisham/adyatithi's default branch (content) and, when the
 # pages change, commits them to main and starts the Pages deploy.
 #
-# adyatithi has no hook into this repo, so this polls: every three hours, and by hand. A push made
+# adyatithi has no hook into this repo, so this polls: once a day, and by hand. A push made
 # with the workflow's own token does not start other workflows, so the deploy is started
 # explicitly (workflow_dispatch is the exception to that rule).
 #
@@ -11,7 +11,7 @@ name: Regenerate festival pages
 
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "41 23 * * *"  # daily, 05:11 IST
   workflow_dispatch:
   # For a future hook from adyatithi (needs a token there): event type "adyatithi-content".
   repository_dispatch:
