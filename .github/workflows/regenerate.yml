@@ -1,0 +1,71 @@
+# Regenerates content/festivals/ from jyotisham/adyatithi's default branch (content) and, when the
+# pages change, commits them to main and starts the Pages deploy.
+#
+# adyatithi has no hook into this repo, so this polls: every three hours, and by hand. A push made
+# with the workflow's own token does not start other workflows, so the deploy is started
+# explicitly (workflow_dispatch is the exception to that rule).
+#
+# build_content.py refuses to write when it cannot read adyatithi or when far fewer pages would
+# result; the run then fails and nothing is committed.
+name: Regenerate festival pages
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+  # For a future hook from adyatithi (needs a token there): event type "adyatithi-content".
+  repository_dispatch:
+    types: [adyatithi-content]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: regenerate
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          repository: jyotisham/adyatithi
+          path: adyatithi-data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements.txt pytest
+      - run: python -m pytest -q scripts
+      - name: Regenerate
+        id: regen
+        shell: bash
+        run: |
+          set -o pipefail
+          sha=$(git -C adyatithi-data rev-parse --short HEAD)
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          python3 scripts/build_content.py --data-dir adyatithi-data --all | tee -a "$GITHUB_STEP_SUMMARY"
+          git add -A content/festivals
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No change from adyatithi $sha." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git diff --cached --stat | tail -1 >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Commit and push
+        if: steps.regen.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Regenerate festival pages from adyatithi ${{ steps.regen.outputs.sha }}"
+          git push origin HEAD:main
+      - name: Deploy
+        if: steps.regen.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run hugo.yml --ref main

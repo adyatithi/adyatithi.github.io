@@ -29,8 +29,10 @@ anything (`--force` overrides the latter; `--dry-run` writes nothing). `python -
 pytest scripts` tests it; the *Content check* workflow runs the tests, and weekly
 a dry run against adyatithi's default branch.
 
-Commit the resulting changes under `content/festivals/` — the GitHub Actions
-workflow just builds whatever is committed, it does not re-run the pipeline.
+The *Regenerate festival pages* workflow does this every three hours (and by
+hand, from the Actions tab): it regenerates from adyatithi's `content` branch
+and, if the pages changed, commits them to `main` and starts the deploy. The
+deploy workflow itself only builds what is committed under `content/festivals/`.
 
 ## Local development
 
