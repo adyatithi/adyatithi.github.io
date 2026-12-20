@@ -84,7 +84,7 @@
     {{ end }}
 
     <p class="festival__source">
-      <a href="{{ .Site.Params.sourceRepo }}/blob/master/{{ .Params.source_path }}" target="_blank" rel="noopener">View source TOML on GitHub ↗</a>
+      <a href="{{ .Site.Params.sourceRepo }}/blob/{{ .Site.Params.sourceBranch | default "content" }}/{{ .Params.source_path }}" target="_blank" rel="noopener">View source on GitHub ↗</a>
     </p>
   </div>
 </article>

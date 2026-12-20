@@ -9,6 +9,7 @@ removePathAccents = true
   tagline = "A living almanac of Hindu festivals, vratas & observances"
   sanskritTitle = "अद्यतिथि"
   sourceRepo = "https://github.com/jyotisham/adyatithi"
+  sourceBranch = "content"
 
 [taxonomies]
   tag = "tags"
