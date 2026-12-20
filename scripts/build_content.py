@@ -335,16 +335,19 @@ def parse_markdown(text: str) -> dict:
         elif current is not None:
             sections[current].append(line)
 
-    def body(lines: list[str]) -> str:
-        # Markdown hard line breaks are two trailing spaces; the TOML kept none of them.
-        return "\n".join(l.rstrip() for l in lines).strip()
+    def body(lines: list[str], keep_breaks: bool = False) -> str:
+        # Shloka lines end in two spaces (Markdown line breaks) where the TOML had none or one;
+        # the site sets shlokas line by line anyway, so they are dropped. In descriptions two
+        # trailing spaces are a deliberate line break, as they were in the TOML: kept.
+        text = "\n".join(lines if keep_breaks else (l.rstrip() for l in lines))
+        return text.strip()
 
     for name, lines in sections.items():
         d = re.fullmatch(r"Description \((\w+)\)", name)
         if name == "Shlokas":
             doc["shlokas"] = body(lines)
         elif d:
-            doc.setdefault("description", {})[d.group(1)] = body(lines)
+            doc.setdefault("description", {})[d.group(1)] = body(lines, keep_breaks=True)
         elif name == "References":
             sub = None
             for line in lines:

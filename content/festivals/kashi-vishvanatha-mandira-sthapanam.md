@@ -10,9 +10,9 @@ category = ["Mahāpuruṣa Observances"]
 timing_summary = "February 27 (Gregorian calendar)"
 
 description_en = '''
-In 1585, the shrine of Kashi Vishweshwara established.
+In 1585, the shrine of Kashi Vishweshwara established.  
 It was built with by minister Todar Mal, unopposed by Akbar (who had by that time grown skeptical of Islam).
-It was inaugurated with worshipping the God by Narayanabhatta, the famous Tikakara of Vrittaratnakara,
+It was inaugurated with worshipping the God by Narayanabhatta, the famous Tikakara of Vrittaratnakara,  
 and one of the Dharmadhipatis of Kashi along with Sheshakrishna Pandit, the guru of Bhattojidikshita and others.
 
 (Date reckoning based on supposition that the worship was conducted during Shivaratri.)
