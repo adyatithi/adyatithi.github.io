@@ -3,7 +3,7 @@ title = "शनिरोहिणी-योगः"
 id = "zanirOhiNI-yOgaH"
 id_display = "śanirohiṇī-yogaḥ"
 slug = "zanirohini-yogah"
-source_path = "time_focus/amrita-siddhi/description_only/zanirOhiNI-yOgaH.toml"
+source_path = "time_focus/amrita-siddhi/description_only/zanirOhiNI-yOgaH.md"
 tags = ["RareDays", "Combinations", "AmritaSiddhiYogaDays"]
 category = ["Calendrical Specials"]
 

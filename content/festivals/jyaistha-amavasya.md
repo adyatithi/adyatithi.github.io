@@ -3,7 +3,7 @@ title = "ज्यैष्ठ-अमावास्या"
 id = "jyaiSTha-amAvAsyA"
 id_display = "jyaiṣṭha-amāvāsyā"
 slug = "jyaistha-amavasya"
-source_path = "time_focus/monthly/amAvAsyA/description_only/jyaiSTha-amAvAsyA.toml"
+source_path = "time_focus/monthly/amAvAsyA/description_only/jyaiSTha-amAvAsyA.md"
 tags = ["AmavasyaDays", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

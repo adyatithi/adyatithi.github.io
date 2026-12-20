@@ -3,7 +3,7 @@ title = "वेङ्कटाचले ज्येष्ठ-अभिद्य
 id = "vEGkaTAcalE_jyESThAbhiSEkaH_(mutyala)"
 id_display = "veṅkaṭācale jyeṣṭhābhiṣekaḥ (mutyala)"
 slug = "vegkatacale-jyesthabhisekah-mutyala"
-source_path = "temples/venkaTAchala/relative_event/vEGkaTAcalE_jyESThAbhiSEkaH_(svarNa)/offset__-1/vEGkaTAcalE_jyESThAbhiSEkaH_(mutyala).toml"
+source_path = "temples/venkaTAchala/relative_event/vEGkaTAcalE_jyESThAbhiSEkaH_(svarNa)/offset__-1/vEGkaTAcalE_jyESThAbhiSEkaH_(mutyala).md"
 tags = ["AndhraTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

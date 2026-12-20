@@ -3,7 +3,7 @@ title = "भृगुवार-सुब्रह्मण्य-व्रतम
 id = "bhRguvAra-subrahmaNya-vratam"
 id_display = "bhṛguvāra-subrahmaṇya-vratam"
 slug = "bhrguvara-subrahmanya-vratam"
-source_path = "devatA/kaumAra/description_only/bhRguvAra-subrahmaNya-vratam.toml"
+source_path = "devatA/kaumAra/description_only/bhRguvAra-subrahmaNya-vratam.md"
 tags = ["SpecialVratam", "LessCommonFestivals"]
 devata = ["Kaumāra (Skanda/Murugan)"]
 category = ["Devatā Observances"]
@@ -34,7 +34,7 @@ shlokas = '''
 त्रीणि व्रतानि यो मर्त्यश्चरति स्कन्दसम्मतम्।
 माहात्म्यं तस्य को वेत्ति गुहतुल्यस्य भूसुराः॥११॥
 य इमं पठतेऽध्यायं यः शृणोति गुहप्रियम्।
-स भुक्त्वा विपुलान् भोगान् मोक्षं याति महीसुराः॥ 
+स भुक्त्वा विपुलान् भोगान् मोक्षं याति महीसुराः॥
 श्री स्कान्दे महापुराणे शङ्करसंहितायां शिवरहस्यखण्डे उपदेशकाण्डे सप्तत्रिंशोऽध्याये
 '''
 

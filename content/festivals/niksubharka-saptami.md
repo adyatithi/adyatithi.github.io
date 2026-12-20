@@ -3,7 +3,7 @@ title = "निक्षुभार्क-सप्तमी"
 id = "nikSubhArka-saptamI"
 id_display = "nikṣubhārka-saptamī"
 slug = "niksubharka-saptami"
-source_path = "general/lunar_month/tithi/11/22/nikSubhArka-saptamI.toml"
+source_path = "general/lunar_month/tithi/11/22/nikSubhArka-saptamI.md"
 tags = ["SpecialVratam", "LessCommonFestivals"]
 month = ["11. Māgha"]
 tithi = ["Saptamī"]
@@ -21,7 +21,7 @@ shlokas = '''
 अवियोगकरं वीर धर्मकामार्थसाधकम्॥
 सप्तम्यामथ षष्ठ्यां वा सङ्क्रान्तौ भानवे दिने।
 हविषा हविर्होमं तु सोपवासः समाचरेत्॥
-निक्षुभार्कस्य चैवार्चां कृत्वा स्वर्णमयीं शुभाम्। 
+निक्षुभार्कस्य चैवार्चां कृत्वा स्वर्णमयीं शुभाम्।
 राजतीं वाथ वाक्षीं वा स्नापयेच्च घृतादिभिः॥
 '''
 

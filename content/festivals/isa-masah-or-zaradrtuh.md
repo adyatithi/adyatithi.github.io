@@ -3,7 +3,7 @@ title = "इष-मासः/शरदृतुः"
 id = "iSa-mAsaH_or_zaradRtuH"
 id_display = "iṣa-māsaḥ òr śaradṛtuḥ"
 slug = "isa-masah-or-zaradrtuh"
-source_path = "time_focus/Rtu/tropical-viSuvAdi/description_only/iSa-mAsaH_or_zaradRtuH.toml"
+source_path = "time_focus/Rtu/tropical-viSuvAdi/description_only/iSa-mAsaH_or_zaradRtuH.md"
 tags = ["SunSankranti", "CommonFestivals"]
 category = ["Calendrical Specials"]
 "references" = ["Smriti Muktaphalam SVR p. 267"]
@@ -18,9 +18,9 @@ shlokas = '''
 —वैद्यनाथ-दीक्षितीये स्मृतिमुक्ताफले आह्निक-काण्डः (पूर्वभागः)
 
 मधुश्च माधवश्च वासन्तिकावृतू
-शुक्रश्च शुचिश्च ग्रैष्मावृतू 
-नभश्च नभस्यश्च वार्‌षिकावृतू 
-इषश्चोर्जश्च शारदावृतू 
+शुक्रश्च शुचिश्च ग्रैष्मावृतू
+नभश्च नभस्यश्च वार्‌षिकावृतू
+इषश्चोर्जश्च शारदावृतू
 सहश्च सहस्यश्च हैमन्तिकावृतू
 तपश्च तपस्यश्च शैशिरावृतू
 —तैत्तिरीय-संहितायां ४-४-११

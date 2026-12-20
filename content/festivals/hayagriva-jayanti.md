@@ -3,7 +3,7 @@ title = "हयग्रीव-जयन्ती"
 id = "hayagrIva~jayantI"
 id_display = "hayagrīva jayantī"
 slug = "hayagriva-jayanti"
-source_path = "devatA/vaiShNava/lunar_month/tithi/05/15/hayagrIva~jayantI.toml"
+source_path = "devatA/vaiShNava/lunar_month/tithi/05/15/hayagrIva~jayantI.md"
 tags = ["OtherAvatarams", "LessCommonFestivals"]
 devata = ["Vaiṣṇava"]
 month = ["05. Śrāvaṇa"]
@@ -25,7 +25,7 @@ shlokas = '''
 श्रोतव्यान्यथ सामानि पूज्या विप्राश्च सर्वथा॥२५॥
 क्रीडितव्यं च भोक्तव्यं तत्रैव स्वजनैः सह।
 जलक्रीडा च कर्तव्या नारीभिर्भर्तृलब्धये॥२६॥
-स्वस्वदेशे स्वस्वगृहे अपि कुर्यान्महोत्सवम्। 
+स्वस्वदेशे स्वस्वगृहे अपि कुर्यान्महोत्सवम्।
 पूजयेच्च हयग्रीवं जपेन्मन्त्रं च तं शृणु॥२७॥
 प्रणवादिर्नमः शब्दस्ततो भगवते इति।
 धर्मायाथ चतुर्थ्यन्तं योज्यं चात्मविशोधनम्॥२८॥

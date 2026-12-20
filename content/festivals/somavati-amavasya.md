@@ -3,7 +3,7 @@ title = "सोमवती अमावास्या"
 id = "sOmavatI_amAvAsyA"
 id_display = "somavatī amāvāsyā"
 slug = "somavati-amavasya"
-source_path = "time_focus/monthly/amAvAsyA/description_only/sOmavatI_amAvAsyA.toml"
+source_path = "time_focus/monthly/amAvAsyA/description_only/sOmavatI_amAvAsyA.md"
 tags = ["RareDays", "Combinations", "AmavasyaDays"]
 category = ["Calendrical Specials"]
 

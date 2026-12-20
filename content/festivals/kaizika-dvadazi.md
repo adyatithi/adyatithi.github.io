@@ -3,7 +3,7 @@ title = "कैशिक-द्वादशी"
 id = "kaizika-dvAdazI"
 id_display = "kaiśika-dvādaśī"
 slug = "kaizika-dvadazi"
-source_path = "temples/Tamil/relative_event/kaizika-EkAdazI/offset__01/kaizika-dvAdazI.toml"
+source_path = "temples/Tamil/relative_event/kaizika-EkAdazI/offset__01/kaizika-dvAdazI.md"
 tags = ["TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

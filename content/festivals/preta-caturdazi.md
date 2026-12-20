@@ -3,14 +3,14 @@ title = "प्रेत-चतुर्दशी"
 id = "prEta-caturdazI"
 id_display = "preta-caturdaśī"
 slug = "preta-caturdazi"
-source_path = "devatA/pitR/lunar_month/tithi/07/29/prEta-caturdazI.toml"
+source_path = "devatA/pitR/lunar_month/tithi/07/29/prEta-caturdazI.md"
 tags = ["LessCommonFestivals"]
 devata = ["Pitṛ (Ancestral)"]
 month = ["07. Āśvina"]
 tithi = ["Caturdaśī"]
 category = ["Devatā Observances"]
 timing_summary = "Āśvina (आश्विन) māsa, Kṛṣṇa Pakṣa Caturdaśī"
-"references" = ["Vrata Chudamani", "Smriti Kaustubha p. 371"]
+"references" = ["Vrata Chudamani", "Smriti Kaustubham p.371"]
 sources = ["Vratacūḍāmaṇi", "Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''

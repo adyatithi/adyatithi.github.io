@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build Hugo content pages from adyatithi TOML festival data.
+"""Build Hugo content pages from adyatithi festival data.
 
 Walks a curated set of top-level directories in the adyatithi data repo,
-parses each festival TOML file, derives human-readable taxonomy values
+parses each festival file (Hugo-style Markdown, as on adyatithi's content
+branch since 8ff2918, or the TOML it used before), derives human-readable taxonomy values
 (month / tithi / nakshatra / devata / category) from the timing metadata
 and folder structure, and emits one Hugo content file per festival under
 content/festivals/.
@@ -258,10 +259,19 @@ def toml_str(s: str) -> str:
 
 
 def toml_multiline(s: str) -> str:
-    """A safe TOML literal multi-line string."""
+    """A safe TOML multi-line string.
+
+    A literal ('''…''') string where possible. But Hugo ends a page's front matter at the first
+    line that starts with '+++', and adyatithi writes inline notes as '+++(…)+++', which can open a
+    line: then a basic (\"\"\"…\"\"\") string, with that '+' escaped as \\u002B.
+    """
     s = s.strip("\n")
-    s = s.replace("'''", "' ' '")
-    return f"'''\n{s}\n'''"
+    if not re.search(r"^\+\+\+", s, re.M):
+        s = s.replace("'''", "' ' '")
+        return f"'''\n{s}\n'''"
+    s = s.replace("\\", "\\\\").replace('"', '\\"')
+    s = re.sub(r"^\+", r"\\u002B", s, flags=re.M)
+    return f'"""\n{s}\n"""'
 
 
 def toml_list(items) -> str:
@@ -298,10 +308,63 @@ def score(record: dict) -> float:
     return s
 
 
+NON_ENTRY_MD = ("_index.md", "README.md")
+FRONT_MATTER_RE = re.compile(r"\A\+\+\+[ \t]*\n(.*?)\n\+\+\+[ \t]*(?:\n|\Z)", re.S)
+
+
+def parse_markdown(text: str) -> dict:
+    """Read one adyatithi Markdown entry into the dict shape of its old TOML form.
+
+    The TOML front matter between '+++' lines holds id, tags, [timing] and [names]. The body's
+    '## ' sections hold what the TOML held as keys: 'Shlokas' -> shlokas, 'Description (xx)' ->
+    description.xx, and 'References' with '### Primary' / '### Secondary' bullet lists ->
+    references_primary / references_secondary. Other sections ('Timing', a prose rendering of
+    [timing], and 'Comments') are not used on the site.
+    """
+    m = FRONT_MATTER_RE.match(text)
+    if not m:
+        raise ValueError("no +++ TOML front matter")
+    doc = tomllib.loads(m.group(1))
+    sections: dict[str, list[str]] = {}
+    current = None
+    for line in text[m.end():].splitlines():
+        h = re.match(r"^##[ \t]+(.+?)\s*$", line)
+        if h:
+            current = h.group(1)
+            sections[current] = []
+        elif current is not None:
+            sections[current].append(line)
+
+    def body(lines: list[str]) -> str:
+        # Markdown hard line breaks are two trailing spaces; the TOML kept none of them.
+        return "\n".join(l.rstrip() for l in lines).strip()
+
+    for name, lines in sections.items():
+        d = re.fullmatch(r"Description \((\w+)\)", name)
+        if name == "Shlokas":
+            doc["shlokas"] = body(lines)
+        elif d:
+            doc.setdefault("description", {})[d.group(1)] = body(lines)
+        elif name == "References":
+            sub = None
+            for line in lines:
+                h3 = re.match(r"^###[ \t]+(.+?)\s*$", line)
+                if h3:
+                    sub = h3.group(1).lower()
+                    continue
+                item = re.match(r"^\s*[-*][ \t]+(.+?)\s*$", line)
+                if item and sub in ("primary", "secondary"):
+                    doc.setdefault(f"references_{sub}", []).append(item.group(1))
+    return doc
+
+
 def parse_file(path: Path, data_dir: Path) -> dict | None:
     try:
-        with path.open("rb") as f:
-            doc = tomllib.load(f)
+        if path.suffix == ".md":
+            doc = parse_markdown(path.read_text(encoding="utf-8"))
+        else:
+            with path.open("rb") as f:
+                doc = tomllib.load(f)
     except Exception as e:  # noqa: BLE001
         print(f"  ! failed to parse {path}: {e}", file=sys.stderr)
         return None
@@ -422,7 +485,9 @@ def build(data_dir: Path, limit: int | None, out_dir: Path | None = None,
         root_dir = data_dir / root
         if not root_dir.exists():
             continue
-        for path in sorted(root_dir.rglob("*.toml")):
+        paths = [p for p in root_dir.rglob("*") if p.suffix in (".md", ".toml")
+                 and p.name not in NON_ENTRY_MD and p.is_file()]
+        for path in sorted(paths):
             rel_parts = path.relative_to(data_dir).parts
             if any(rel_parts[: len(ex)] == ex for ex in EXCLUDED_SUBPATHS):
                 continue
@@ -461,17 +526,12 @@ def build(data_dir: Path, limit: int | None, out_dir: Path | None = None,
     out_dir = out_dir or SITE_ROOT / "content" / "festivals"
     existing = len(list(out_dir.glob("*.md"))) if out_dir.exists() else 0
     # Never replace the committed pages with (almost) nothing: the pages are deleted before the new
-    # ones are written, and the data dir may have changed shape under us. adyatithi moved its rules
-    # from *.toml to Hugo-style *.md (jyotisham/adyatithi 8ff2918, its content branch), which this
-    # script does not read: run against that, it parses no file at all.
+    # ones are written, and the data dir may have changed shape under us (as when adyatithi moved
+    # from *.toml to Hugo-style *.md at 8ff2918).
     if not candidates:
-        n_md = sum(1 for root in INCLUDED_ROOTS if (data_dir / root).exists()
-                   for p in (data_dir / root).rglob("*.md") if p.name not in ("_index.md", "README.md"))
         raise SourceError(
-            f"no festival TOML parsed under {data_dir}"
-            + (f"; it has {n_md} Markdown festival files: adyatithi after its TOML -> Markdown move"
-               " (8ff2918), which this script does not read yet" if n_md else "")
-            + f". Left the {existing} existing pages alone.")
+            f"no festival entry (.md or .toml) parsed under {data_dir}."
+            f" Left the {existing} existing pages alone.")
     if existing and len(selected) < existing // 2 and not force:
         raise SourceError(
             f"would replace {existing} pages with {len(selected)}; pass --force if that is intended.")

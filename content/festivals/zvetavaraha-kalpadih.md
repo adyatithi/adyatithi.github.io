@@ -3,7 +3,7 @@ title = "श्वेतवराह-कल्पादिः"
 id = "zvEtavarAha-kalpAdiH"
 id_display = "śvetavarāha-kalpādiḥ"
 slug = "zvetavaraha-kalpadih"
-source_path = "time_focus/kalpAdiH/lunar_month/tithi/01/01/zvEtavarAha-kalpAdiH.toml"
+source_path = "time_focus/kalpAdiH/lunar_month/tithi/01/01/zvEtavarAha-kalpAdiH.md"
 tags = ["KalpadiDays", "LessCommonFestivals"]
 month = ["01. Caitra"]
 tithi = ["Pratipat"]
@@ -11,7 +11,7 @@ category = ["Calendrical Specials"]
 kaala = "अपराह्णः"
 priority_rule = "vyaapti"
 timing_summary = "Caitra (चैत्र) māsa, Śukla Pakṣa Pratipat, at अपराह्णः"
-"references" = ["Smriti Kaustubham p.87--88"]
+"references" = ["Smriti Kaustubham p.87-88"]
 sources = ["Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''

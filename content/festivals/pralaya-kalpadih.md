@@ -3,7 +3,7 @@ title = "प्रलय-कल्पादिः"
 id = "pralaya-kalpAdiH"
 id_display = "pralaya-kalpādiḥ"
 slug = "pralaya-kalpadih"
-source_path = "time_focus/kalpAdiH/lunar_month/tithi/09/09/pralaya-kalpAdiH.toml"
+source_path = "time_focus/kalpAdiH/lunar_month/tithi/09/09/pralaya-kalpAdiH.md"
 tags = ["KalpadiDays", "LessCommonFestivals"]
 month = ["09. Mārgaśira"]
 tithi = ["Navamī"]
@@ -11,7 +11,7 @@ category = ["Calendrical Specials"]
 kaala = "अपराह्णः"
 priority_rule = "vyaapti"
 timing_summary = "Mārgaśira (मार्गशिर) māsa, Śukla Pakṣa Navamī, at अपराह्णः"
-"references" = ["Smriti Kaustubham p.87--88"]
+"references" = ["Smriti Kaustubham p.87-88"]
 sources = ["Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''

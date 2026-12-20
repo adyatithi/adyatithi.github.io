@@ -3,7 +3,7 @@ title = "महामाघोत्सवः"
 id = "mahAmaghOtsavaH"
 id_display = "mahāmaghotsavaḥ"
 slug = "mahamaghotsavah"
-source_path = "time_focus/special-tithis/description_only/mahAmaghOtsavaH.toml"
+source_path = "time_focus/special-tithis/description_only/mahAmaghOtsavaH.md"
 tags = ["RareDays", "TamilnaduTempleFestivals", "Combinations"]
 category = ["Calendrical Specials"]
 

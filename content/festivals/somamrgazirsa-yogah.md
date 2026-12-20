@@ -3,7 +3,7 @@ title = "सोममृगशीर्ष-योगः"
 id = "sOmamRgazIrSa-yOgaH"
 id_display = "somamṛgaśīrṣa-yogaḥ"
 slug = "somamrgazirsa-yogah"
-source_path = "time_focus/amrita-siddhi/description_only/sOmamRgazIrSa-yOgaH.toml"
+source_path = "time_focus/amrita-siddhi/description_only/sOmamRgazIrSa-yOgaH.md"
 tags = ["RareDays", "Combinations", "AmritaSiddhiYogaDays"]
 category = ["Calendrical Specials"]
 

@@ -3,7 +3,7 @@ title = "शनि-प्रदोष-व्रतम्"
 id = "zani-pradOSa-vratam"
 id_display = "śani-pradoṣa-vratam"
 slug = "zani-pradosa-vratam"
-source_path = "time_focus/monthly/pradoSha/description_only/zani-pradOSa-vratam.toml"
+source_path = "time_focus/monthly/pradoSha/description_only/zani-pradOSa-vratam.md"
 tags = ["MonthlyVratam", "PradoshaVratam", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

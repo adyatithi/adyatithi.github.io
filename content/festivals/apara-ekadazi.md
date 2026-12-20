@@ -3,7 +3,7 @@ title = "अपरा-एकादशी"
 id = "aparA-EkAdazI"
 id_display = "aparā-ekādaśī"
 slug = "apara-ekadazi"
-source_path = "time_focus/monthly/ekAdashI/description_only/aparA-EkAdazI.toml"
+source_path = "time_focus/monthly/ekAdashI/description_only/aparA-EkAdazI.md"
 tags = ["MonthlyVratam", "EkadashiVratam", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

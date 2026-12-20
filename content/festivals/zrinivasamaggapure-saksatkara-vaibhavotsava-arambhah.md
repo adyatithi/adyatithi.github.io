@@ -3,7 +3,7 @@ title = "श्रीनिवासमङ्गापुरे साक्ष�
 id = "zrInivAsamaGgApurE_sAkSAtkAra-vaibhavOtsava-ArambhaH"
 id_display = "śrīnivāsamaṅgāpure sākṣātkāra-vaibhavotsava-ārambhaḥ"
 slug = "zrinivasamaggapure-saksatkara-vaibhavotsava-arambhah"
-source_path = "temples/Andhra/relative_event/zrInivAsamaGgApurE_sAkSAtkAra-vaibhavOtsavaH/offset__-1/zrInivAsamaGgApurE_sAkSAtkAra-vaibhavOtsava-ArambhaH.toml"
+source_path = "temples/Andhra/relative_event/zrInivAsamaGgApurE_sAkSAtkAra-vaibhavOtsavaH/offset__-1/zrInivAsamaGgApurE_sAkSAtkAra-vaibhavOtsava-ArambhaH.md"
 tags = ["AndhraTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

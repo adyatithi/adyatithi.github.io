@@ -3,7 +3,7 @@ title = "मत्स्य-जयन्ती"
 id = "matsya~jayantI"
 id_display = "matsya jayantī"
 slug = "matsya-jayanti"
-source_path = "devatA/vaiShNava/lunar_month/tithi/01/28/matsya~jayantI.toml"
+source_path = "devatA/vaiShNava/lunar_month/tithi/01/28/matsya~jayantI.md"
 tags = ["Dashavataram", "LessCommonFestivals"]
 devata = ["Vaiṣṇava"]
 month = ["01. Caitra"]
@@ -26,7 +26,7 @@ shlokas = '''
 —श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां अष्टमस्कन्धे चतुर्विंशोऽध्यायः
 
 चैत्रे मास्यसिते पक्षे त्रयोदश्यां तिथौ विभुः।
-उदभून्मत्स्यरूपेण रक्षार्थमवनेर्हरिः॥ 
+उदभून्मत्स्यरूपेण रक्षार्थमवनेर्हरिः॥
 अवतारदिने पुण्ये हरिमुद्दिश्य भक्तितः।
 उपवासादि यत् किञ्चित्तदानन्त्याय कल्पते॥
 '''

@@ -3,7 +3,7 @@ title = "वैशाख-पूर्णिमा-स्नानम्"
 id = "vaizAkha-pUrNimA-snAnam"
 id_display = "vaiśākha-pūrṇimā-snānam"
 slug = "vaizakha-purnima-snanam"
-source_path = "general/lunar_month/tithi/02/15/vaizAkha-pUrNimA-snAnam.toml"
+source_path = "general/lunar_month/tithi/02/15/vaizAkha-pUrNimA-snAnam.md"
 tags = ["SpecialSnanam", "LessCommonFestivals"]
 month = ["02. Vaiśākha"]
 tithi = ["Pūrṇimā"]
@@ -11,8 +11,8 @@ category = ["General Observances"]
 kaala = "प्राक्तनारुणोदयः"
 priority_rule = "paraviddha"
 timing_summary = "Vaiśākha (वैशाख) māsa, Śukla Pakṣa Pūrṇimā, at प्राक्तनारुणोदयः"
-"references" = ["Satyavrata Smriti", "Vrata Nirnaya Kalpavalli"]
-sources = ["Satyavrata Smṛti", "Vratanirṇayakalpavallī"]
+"references" = ["Satyavrata Smriti", "Vrata Nirnaya Kalpavalli", "Smriti Kaustubham p.115-116"]
+sources = ["Satyavrata Smṛti", "Vratanirṇayakalpavallī", "Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''
 उदयात् प्राक् चतस्रस्तु नाडिका अरुणोदयः।
@@ -34,6 +34,21 @@ shlokas = '''
 वैशाख्यां पौर्णमास्यां तु विशाखासु विशेषतः।
 ससमुद्रगुहा तेन सशैलवनकानना।
 सप्तद्वीपान्विता दत्ता पृथिवी नात्र संशयः॥
+
+मदनरत्ने आदित्यपुराणे—
+वैशाख्यां पौर्णमास्यां च सृष्टाः कमलयोनिना।
+तिलाः कृष्णाश्च गौराश्च तृप्तये सर्वदेहिनाम्॥
+तस्मात्कार्यं तिलैः स्नानं तथाग्नौ जुहुयात्तिलान्।
+निवेदितव्यं विधिवत्तिलपात्रं तु विष्णवे॥
+
+तिलपात्र-दान-मन्त्रः—
+तिला वै सोमदैवत्याः सुरैः सृष्टास्तु गोसवे।
+स्वर्गप्रदाः स्वतन्त्राश्च ते मां रक्षन्तु नित्यशः॥
+
+अपरार्के—
+सान्नमुदकुम्भं च वैशाख्यां च विशेषतः।
+निर्दिश्य धर्मराजाय गोदानफलमाप्नुयात्॥
+—स्मृतिकौस्तुभे
 '''
 
 description_en = '''

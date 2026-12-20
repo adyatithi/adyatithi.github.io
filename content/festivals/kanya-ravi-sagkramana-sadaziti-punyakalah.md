@@ -3,7 +3,7 @@ title = "कन्या-रवि-सङ्क्रमण-षडशीति-�
 id = "kanyA-ravi-saGkramaNa-SaDazIti-puNyakAlaH"
 id_display = "kanyā-ravi-saṅkramaṇa-ṣaḍaśīti-puṇyakālaḥ"
 slug = "kanya-ravi-sagkramana-sadaziti-punyakalah"
-source_path = "time_focus/sankrAnti/description_only/kanyA-ravi-saGkramaNa-SaDazIti-puNyakAlaH.toml"
+source_path = "time_focus/sankrAnti/description_only/kanyA-ravi-saGkramaNa-SaDazIti-puNyakAlaH.md"
 tags = ["SunSankranti", "CommonFestivals"]
 category = ["Calendrical Specials"]
 "references" = ["Smriti Muktaphalam SVR p. 267"]
@@ -12,7 +12,7 @@ sources = ["Smṛtimuktāphala (Vaidyanātha Dīkṣita)"]
 shlokas = '''
 कन्याप्रवेशे वस्त्राणां वेश्मनां दानमेव च॥
 —निर्णयसिन्धुः
-कन्याप्रवेशे वस्त्राणां सुरभीणां तथैव च॥ 
+कन्याप्रवेशे वस्त्राणां सुरभीणां तथैव च॥
 —स्मृतिकौस्तुभे
 सङ्क्रान्तिस्नानाकरणे प्रत्यवायमाह शातातपः—
 सूर्यसङ्क्रमणे पुण्ये न स्नायाद्यदि मानवः।

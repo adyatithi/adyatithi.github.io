@@ -2,10 +2,9 @@
 #
 # * tests: on every push and pull request.
 # * source: weekly and by hand, a dry run (nothing written) against jyotisham/adyatithi's default
-#   branch. It fails while build_content.py cannot read that branch (e.g. since adyatithi moved its
-#   rules from TOML to Markdown at 8ff2918), or when it would replace the committed pages with far
-#   fewer: a signal to update the script before the next regeneration, not a broken site (the
-#   site deploys what is committed in content/festivals/).
+#   branch. It fails when build_content.py cannot read that branch, or when it would replace the
+#   committed pages with far fewer: a signal to update the script before the next regeneration,
+#   not a broken site (the site deploys what is committed in content/festivals/).
 name: Content check
 
 on:
@@ -45,5 +44,6 @@ jobs:
       - run: pip install -r scripts/requirements.txt
       - name: Dry run against adyatithi's default branch
         run: |
+          set -o pipefail  # else tee's success hides the script's failure
           echo "adyatithi $(git -C adyatithi rev-parse --short HEAD)" >> "$GITHUB_STEP_SUMMARY"
           python3 scripts/build_content.py --data-dir adyatithi --all --dry-run 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"

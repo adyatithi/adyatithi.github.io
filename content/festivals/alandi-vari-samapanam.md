@@ -3,7 +3,7 @@ title = "आळन्दी-वारी-समापनम्"
 id = "ALandI-vArI-samApanam"
 id_display = "āḻandī-vārī-samāpanam"
 slug = "alandi-vari-samapanam"
-source_path = "temples/Maharashtra/relative_event/ASADhI-vArI/offset__00/ALandI-vArI-samApanam.toml"
+source_path = "temples/Maharashtra/relative_event/ASADhI-vArI/offset__00/ALandI-vArI-samApanam.md"
 tags = ["MaharashtraTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

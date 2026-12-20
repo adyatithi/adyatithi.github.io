@@ -3,7 +3,7 @@ title = "द्विदल-व्रतम्"
 id = "dvidala-vratam"
 id_display = "dvidala-vratam"
 slug = "dvidala-vratam"
-source_path = "general/description_only/dvidala-vratam.toml"
+source_path = "general/description_only/dvidala-vratam.md"
 tags = ["Vratam", "SpecialPeriod", "CommonFestivals"]
 category = ["General Observances"]
 

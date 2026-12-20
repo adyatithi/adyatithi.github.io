@@ -3,7 +3,7 @@ title = "भृगुज्येष्ठ-नक्तव्रत-योगः
 id = "bhRgujyESTha-naktavrata-yOgaH"
 id_display = "bhṛgujyeṣṭha-naktavrata-yogaḥ"
 slug = "bhrgujyestha-naktavrata-yogah"
-source_path = "time_focus/nakta-vrata-yoga/description_only/bhRgujyESTha-naktavrata-yOgaH.toml"
+source_path = "time_focus/nakta-vrata-yoga/description_only/bhRgujyESTha-naktavrata-yOgaH.md"
 tags = ["RareDays", "Combinations", "NaktaVrataYogaDays"]
 category = ["Calendrical Specials"]
 

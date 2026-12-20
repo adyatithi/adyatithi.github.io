@@ -3,7 +3,7 @@ title = "हरिवासरः"
 id = "harivAsaraH"
 id_display = "harivāsaraḥ"
 slug = "harivasarah"
-source_path = "time_focus/monthly/ekAdashI/description_only/harivAsaraH.toml"
+source_path = "time_focus/monthly/ekAdashI/description_only/harivAsaraH.md"
 tags = ["MonthlyVratam", "EkadashiVratam", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 
@@ -17,7 +17,7 @@ shlokas = '''
 
 वैद्यनाथदीक्षितीये तिथिनिर्णयकाण्डे विष्णुधर्मे—
 असम्भाष्यांस्तु सम्भाष्य तुलस्यतसिकादलम्।
-द्वादश्यामच्युतफलम् आगस्त्यं पत्रमेव वा। 
+द्वादश्यामच्युतफलम् आगस्त्यं पत्रमेव वा।
 आमलक्याः फलं वापि पारणे प्राश्य शुद्ध्यति॥
 '''
 

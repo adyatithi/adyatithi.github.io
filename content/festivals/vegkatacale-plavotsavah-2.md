@@ -3,7 +3,7 @@ title = "वेङ्कटाचले प्लवोत्सवः"
 id = "vEGkaTAcalE_plavOtsavaH~2"
 id_display = "veṅkaṭācale plavotsavaḥ 2"
 slug = "vegkatacale-plavotsavah-2"
-source_path = "temples/venkaTAchala/relative_event/vEGkaTAcalE_plavOtsava-samApanam/offset__-3/vEGkaTAcalE_plavOtsavaH~2.toml"
+source_path = "temples/venkaTAchala/relative_event/vEGkaTAcalE_plavOtsava-samApanam/offset__-3/vEGkaTAcalE_plavOtsavaH~2.md"
 tags = ["AndhraTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

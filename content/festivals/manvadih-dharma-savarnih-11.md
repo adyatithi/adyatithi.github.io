@@ -3,7 +3,7 @@ title = "मन्वादिः-(धर्म-सावर्णिः-[११
 id = "manvAdiH~(dharma-sAvarNiH~[11])"
 id_display = "manvādiḥ (dharma-sāvarṇiḥ [11])"
 slug = "manvadih-dharma-savarnih-11"
-source_path = "time_focus/manvAdiH/lunar_month/tithi/08/15/manvAdiH~(dharma-sAvarNiH~[11]).toml"
+source_path = "time_focus/manvAdiH/lunar_month/tithi/08/15/manvAdiH~(dharma-sAvarNiH~[11]).md"
 tags = ["ManvadiDays", "LessCommonFestivals"]
 month = ["08. Kārtika"]
 tithi = ["Pūrṇimā"]
@@ -31,7 +31,7 @@ shlokas = '''
 कृतं श्राद्धं विधानेन मन्वादिषु युगादिषु॥
 हायनानि द्विसाहस्रं पितॄणां तृप्तिदं भवेत्।
 आसु स्नानं जपो होमः पुण्यानन्त्याय कल्पते॥
-महाभारतेऽपि— 
+महाभारतेऽपि—
 या मन्वाद्या युगाद्याश्च तिथयस्तासु मानवः।
 स्नात्वा भुक्त्वा च दत्त्वा च तदनन्तफलं लभेत्॥
 कालादर्शेऽपि—

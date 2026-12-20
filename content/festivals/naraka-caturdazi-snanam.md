@@ -3,7 +3,7 @@ title = "नरक-चतुर्दशी-स्नानम्"
 id = "naraka-caturdazI-snAnam"
 id_display = "naraka-caturdaśī-snānam"
 slug = "naraka-caturdazi-snanam"
-source_path = "general/lunar_month/tithi/07/29/naraka-caturdazI-snAnam.toml"
+source_path = "general/lunar_month/tithi/07/29/naraka-caturdazI-snAnam.md"
 tags = ["CommonFestivals"]
 month = ["07. Āśvina"]
 tithi = ["Caturdaśī"]
@@ -21,7 +21,7 @@ shlokas = '''
 ब्राह्मे—
 तैले लक्ष्मीर्जले गङ्गा दीपावल्यां चतुर्दशी।
 प्रातःस्नानं तु यः कुर्याद्यमलोकं न पश्यति॥
-अत्र चन्द्रोदयस्नानासम्भवे प्रातःकालो गौणत्वेन विधीयते। स्वकालादुत्तरो गौण इति सामान्यशास्त्रात्। 
+अत्र चन्द्रोदयस्नानासम्भवे प्रातःकालो गौणत्वेन विधीयते। स्वकालादुत्तरो गौण इति सामान्यशास्त्रात्।
 स्नाने विशेषस्तत्रैव—
 अपामार्गमथो तुम्बीं प्रपुन्नाटमथापरम्।
 भ्रामयेत्स्नानमध्ये तु नरकस्य क्षयाय वै॥

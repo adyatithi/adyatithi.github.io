@@ -3,7 +3,7 @@ title = "अलर्मेल्मङ्गापुरे प्लवोत�
 id = "alarmElmaGgApurE_plavOtsavaH~2"
 id_display = "alarmelmaṅgāpure plavotsavaḥ 2"
 slug = "alarmelmaggapure-plavotsavah-2"
-source_path = "temples/Andhra/relative_event/alarmElmaGgApurE_plavOtsava-samApanam/offset__-3/alarmElmaGgApurE_plavOtsavaH~2.toml"
+source_path = "temples/Andhra/relative_event/alarmElmaGgApurE_plavOtsava-samApanam/offset__-3/alarmElmaGgApurE_plavOtsavaH~2.md"
 tags = ["AndhraTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

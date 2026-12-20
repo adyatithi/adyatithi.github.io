@@ -3,7 +3,7 @@ title = "कल्कि-जयन्ती"
 id = "kalki~jayantI"
 id_display = "kalki jayantī"
 slug = "kalki-jayanti"
-source_path = "devatA/vaiShNava/lunar_month/tithi/06/02/kalki~jayantI.toml"
+source_path = "devatA/vaiShNava/lunar_month/tithi/06/02/kalki~jayantI.md"
 tags = ["Dashavataram", "LessCommonFestivals"]
 devata = ["Vaiṣṇava"]
 month = ["06. Bhādrapada"]
@@ -22,7 +22,7 @@ shlokas = '''
 उपवासादि यत् किञ्चित्तदानन्त्याय कल्पते॥
 —वैद्यनाथ-दीक्षितीयम्
 व्रतनिर्णयकल्पवल्ली—
-भाद्रपदशुक्लद्वितीया कल्किजयन्ती। सा प्रातःकालव्यापिनी ग्राह्या। 
+भाद्रपदशुक्लद्वितीया कल्किजयन्ती। सा प्रातःकालव्यापिनी ग्राह्या।
 तथा चोक्तं भविष्योत्तरे—
 भाद्रे शुक्लद्वितीयायां हस्तभे गुरुवासरे।
 कन्यालग्ने तु राजेन्द्र हरिः कलिकिरूपधृत्॥ इति।

@@ -3,7 +3,7 @@ title = "उत्थान-एकादशी"
 id = "utthAna-EkAdazI"
 id_display = "utthāna-ekādaśī"
 slug = "utthana-ekadazi"
-source_path = "time_focus/monthly/ekAdashI/description_only/utthAna-EkAdazI.toml"
+source_path = "time_focus/monthly/ekAdashI/description_only/utthAna-EkAdazI.md"
 tags = ["MonthlyVratam", "EkadashiVratam", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

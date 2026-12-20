@@ -3,7 +3,7 @@ title = "तिरुविशलूर् गङ्गाकर्षण-मह
 id = "tiruvizalUr_gaGgAkarSaNa-mahOtsava-ArambhaH"
 id_display = "tiruviśalūr gaṅgākarṣaṇa-mahotsava-ārambhaḥ"
 slug = "tiruvizalur-gaggakarsana-mahotsava-arambhah"
-source_path = "temples/Tamil/relative_event/tiruvizalUr_gaGgAkarSaNa-mahOtsava-samApanam/offset__-9/tiruvizalUr_gaGgAkarSaNa-mahOtsava-ArambhaH.toml"
+source_path = "temples/Tamil/relative_event/tiruvizalUr_gaGgAkarSaNa-mahOtsava-samApanam/offset__-9/tiruvizalUr_gaGgAkarSaNa-mahOtsava-ArambhaH.md"
 tags = ["MahapurushaEvents", "TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

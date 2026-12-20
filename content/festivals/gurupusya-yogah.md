@@ -3,7 +3,7 @@ title = "गुरुपुष्य-योगः"
 id = "gurupuSya-yOgaH"
 id_display = "gurupuṣya-yogaḥ"
 slug = "gurupusya-yogah"
-source_path = "time_focus/amrita-siddhi/description_only/gurupuSya-yOgaH.toml"
+source_path = "time_focus/amrita-siddhi/description_only/gurupuSya-yOgaH.md"
 tags = ["RareDays", "Combinations", "AmritaSiddhiYogaDays"]
 category = ["Calendrical Specials"]
 

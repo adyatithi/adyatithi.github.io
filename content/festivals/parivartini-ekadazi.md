@@ -3,13 +3,16 @@ title = "परिवर्तिनी-एकादशी"
 id = "parivartinI-EkAdazI"
 id_display = "parivartinī-ekādaśī"
 slug = "parivartini-ekadazi"
-source_path = "time_focus/monthly/ekAdashI/description_only/parivartinI-EkAdazI.toml"
-tags = ["MonthlyVratam", "EkadashiVratam", "LessCommonFestivals"]
+source_path = "time_focus/monthly/ekAdashI/description_only/parivartinI-EkAdazI.md"
+tags = ["MonthlyVratam", "EkadashiVratam"]
 category = ["Calendrical Specials"]
+"references" = ["Padma Puranam, Uttara Khanda, Adhyaya 69.9-10"]
+sources = ["Padma Purāṇa"]
 
 shlokas = '''
 वासुदेव जगन्नाथ प्राप्तेयं द्वादशी तव।
 पार्श्वेन परिवर्तस्व सुखं स्वपिहि माधव॥
+—शब्दकल्पद्रुमः (तिथितत्त्वम्)
 
 पक्षे पक्षे च कर्तव्यमेकादश्यामुपोषणम्।
 यदीच्छेद्विष्णुसायुज्यं श्रियं सन्ततिमात्मनः।

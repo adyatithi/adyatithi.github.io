@@ -3,14 +3,14 @@ title = "वैशाख-मास-अन्तिमत्रयतिथि-�
 id = "vaizAkha-mAsa-antimatrayatithi-vratam"
 id_display = "vaiśākha-māsa-antimatrayatithi-vratam"
 slug = "vaizakha-masa-antimatrayatithi-vratam"
-source_path = "general/description_only/vaizAkha-mAsa-antimatrayatithi-vratam.toml"
+source_path = "general/description_only/vaizAkha-mAsa-antimatrayatithi-vratam.md"
 tags = ["LessCommonFestivals"]
 category = ["General Observances"]
 "references" = ["Skanda Puranam"]
 sources = ["Skanda Purāṇa"]
 
 shlokas = '''
-यः माधवे वैशाखमासे, त्रयोदशीचतुर्दशीपूर्णिमासु तिथिषु स्नानादिकं करोति 
+यः माधवे वैशाखमासे, त्रयोदशीचतुर्दशीपूर्णिमासु तिथिषु स्नानादिकं करोति
 स निश्चयेन मोक्षं प्राप्नुयात्। यथा पुरा धनशर्मा ब्राह्मणः त्रयः प्रेताश्च
 मुक्तिं प्रापुरिति। अत्र प्रसिद्धा कथा सप्तदशाध्यायात्मकपाद्मोक्तवैशाखमाहात्म्ये।
 पुरा विष्णुना त्रयोदश्यां हिरण्याक्षः, चतुर्दश्यां मधुश्च घातितः,

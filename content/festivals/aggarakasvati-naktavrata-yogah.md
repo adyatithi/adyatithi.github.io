@@ -3,7 +3,7 @@ title = "अङ्गारकस्वाती-नक्तव्रत-यो
 id = "aGgArakasvAtI-naktavrata-yOgaH"
 id_display = "aṅgārakasvātī-naktavrata-yogaḥ"
 slug = "aggarakasvati-naktavrata-yogah"
-source_path = "time_focus/nakta-vrata-yoga/description_only/aGgArakasvAtI-naktavrata-yOgaH.toml"
+source_path = "time_focus/nakta-vrata-yoga/description_only/aGgArakasvAtI-naktavrata-yOgaH.md"
 tags = ["RareDays", "Combinations", "NaktaVrataYogaDays"]
 category = ["Calendrical Specials"]
 

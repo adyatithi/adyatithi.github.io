@@ -3,7 +3,7 @@ title = "भीष्म-पञ्चक-व्रत-आरम्भः"
 id = "bhISma-paJcaka-vrata-ArambhaH"
 id_display = "bhīṣma-pañcaka-vrata-ārambhaḥ"
 slug = "bhisma-pajcaka-vrata-arambhah"
-source_path = "mahApuruSha/xatra/lunar_month/tithi/08/11/bhISma-paJcaka-vrata-ArambhaH.toml"
+source_path = "mahApuruSha/xatra/lunar_month/tithi/08/11/bhISma-paJcaka-vrata-ArambhaH.md"
 tags = ["LessCommonFestivals"]
 tradition = ["Kings & Dynasties"]
 month = ["08. Kārtika"]
@@ -42,7 +42,6 @@ shlokas = '''
 प्रदत्त्वा पापपुरुषं वर्षमध्ये सुतं लभेत्॥१२॥
 अवश्यमेव कर्तव्यं तस्माद् भीष्मस्य पञ्चकम्।
 विष्णुप्रीतिकरं प्रोक्तं मया भीष्मस्य पञ्चकम्॥१३॥
-इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां द्वितीये वैष्णवखण्डे कार्तिकमासमाहात्म्ये भीष्मपञ्चकव्रतमाहात्म्यवर्णनंनाम द्वात्रिंशोऽध्यायः॥३२॥
 '''
 
 description_en = '''

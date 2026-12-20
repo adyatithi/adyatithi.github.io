@@ -3,7 +3,7 @@ title = "कपालीश्वरयात्रा"
 id = "kapAlI_tEr"
 id_display = "kapālī ter"
 slug = "kapali-ter"
-source_path = "temples/Tamil/relative_event/kar2pagAmbAL–kapAlIzvarar_tirukkalyANam/offset__-3/kapAlI_tEr.toml"
+source_path = "temples/Tamil/relative_event/kar2pagAmbAL–kapAlIzvarar_tirukkalyANam/offset__-3/kapAlI_tEr.md"
 tags = ["TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

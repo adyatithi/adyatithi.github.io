@@ -3,7 +3,7 @@ title = "चन्द्र-ग्रहणम् (केतुग्रस्�
 id = "candra-grahaNam~(rAhupucchagrasta)"
 id_display = "candra-grahaṇam (rāhupucchagrasta)"
 slug = "candra-grahanam-rahupucchagrasta"
-source_path = "time_focus/Eclipses/description_only/candra-grahaNam~(rAhupucchagrasta).toml"
+source_path = "time_focus/Eclipses/description_only/candra-grahaNam~(rAhupucchagrasta).md"
 tags = ["RareDays", "Eclipses"]
 category = ["Calendrical Specials"]
 

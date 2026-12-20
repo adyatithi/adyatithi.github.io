@@ -3,7 +3,7 @@ title = "भृगुरेवती-योगः"
 id = "bhRgurEvatI-yOgaH"
 id_display = "bhṛgurevatī-yogaḥ"
 slug = "bhrgurevati-yogah"
-source_path = "time_focus/amrita-siddhi/description_only/bhRgurEvatI-yOgaH.toml"
+source_path = "time_focus/amrita-siddhi/description_only/bhRgurEvatI-yOgaH.md"
 tags = ["RareDays", "Combinations", "AmritaSiddhiYogaDays"]
 category = ["Calendrical Specials"]
 

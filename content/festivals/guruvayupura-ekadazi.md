@@ -3,7 +3,7 @@ title = "गुरुवायुपुर-एकादशी"
 id = "guruvAyupura-EkAdazI"
 id_display = "guruvāyupura-ekādaśī"
 slug = "guruvayupura-ekadazi"
-source_path = "temples/Kerala/description_only/guruvAyupura-EkAdazI.toml"
+source_path = "temples/Kerala/description_only/guruvAyupura-EkAdazI.md"
 tags = ["MonthlyVratam", "EkadashiVratam", "KeralaTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

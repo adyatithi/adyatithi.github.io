@@ -3,7 +3,7 @@ title = "viṣukkaṉi"
 id = "viSukkan2i"
 id_display = "viṣukkaṉi"
 slug = "visukkan2i"
-source_path = "tamil/description_only/viSukkan2i.toml"
+source_path = "tamil/description_only/viSukkan2i.md"
 tags = ["CommonFestivals", "SunSankranti"]
 category = ["Tamil Traditions"]
 

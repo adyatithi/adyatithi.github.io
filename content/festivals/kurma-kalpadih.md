@@ -3,7 +3,7 @@ title = "कूर्म-कल्पादिः"
 id = "kUrma-kalpAdiH"
 id_display = "kūrma-kalpādiḥ"
 slug = "kurma-kalpadih"
-source_path = "time_focus/kalpAdiH/lunar_month/tithi/01/05/kUrma-kalpAdiH.toml"
+source_path = "time_focus/kalpAdiH/lunar_month/tithi/01/05/kUrma-kalpAdiH.md"
 tags = ["KalpadiDays", "LessCommonFestivals"]
 month = ["01. Caitra"]
 tithi = ["Pañcamī"]
@@ -11,7 +11,7 @@ category = ["Calendrical Specials"]
 kaala = "अपराह्णः"
 priority_rule = "vyaapti"
 timing_summary = "Caitra (चैत्र) māsa, Śukla Pakṣa Pañcamī, at अपराह्णः"
-"references" = ["Smriti Kaustubham p.87--88"]
+"references" = ["Smriti Kaustubham p.87-88"]
 sources = ["Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''

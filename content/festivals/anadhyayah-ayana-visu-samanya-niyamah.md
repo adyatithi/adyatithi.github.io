@@ -3,7 +3,7 @@ title = "अनध्यायः"
 id = "anadhyAyaH-ayana-viSu-sAmAnya-niyamAH"
 id_display = "anadhyāyaḥ-ayana-viṣu-sāmānya-niyamāḥ"
 slug = "anadhyayah-ayana-visu-samanya-niyamah"
-source_path = "time_focus/adhyayana/description_only/anadhyAyaH-ayana-viSu-sAmAnya-niyamAH.toml"
+source_path = "time_focus/adhyayana/description_only/anadhyAyaH-ayana-viSu-sAmAnya-niyamAH.md"
 tags = ["AnadhyayanaDays", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

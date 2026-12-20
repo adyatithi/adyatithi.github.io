@@ -3,7 +3,7 @@ title = "कृत्तिका-व्रतम्"
 id = "kRttikA-vratam"
 id_display = "kṛttikā-vratam"
 slug = "krttika-vratam"
-source_path = "devatA/kaumAra/sidereal_solar_month/nakshatra/00/03/kRttikA-vratam.toml"
+source_path = "devatA/kaumAra/sidereal_solar_month/nakshatra/00/03/kRttikA-vratam.md"
 tags = ["SpecialVratam", "LessCommonFestivals"]
 devata = ["Kaumāra (Skanda/Murugan)"]
 nakshatra = ["Kṛttikā"]
@@ -33,7 +33,7 @@ shlokas = '''
 स लब्ध्वा वाञ्छितं सर्वं शिवलोकमनुत्तमम्।
 प्राप्य मोक्षं व्रजत्यन्ते गुहस्यैव प्रसादतः॥१०॥
 त्रीणि व्रतानि यो मर्त्यश्चरति स्कन्दसम्मतम्।
-माहात्म्यं तस्य को वेत्ति गुहतुल्यस्य भूसुराः॥११॥ 
+माहात्म्यं तस्य को वेत्ति गुहतुल्यस्य भूसुराः॥११॥
 श्री स्कान्दे महापुराणे शङ्करसंहितायां शिवरहस्यखण्डे उपदेशकाण्डे सप्तत्रिंशोऽध्याये
 '''
 

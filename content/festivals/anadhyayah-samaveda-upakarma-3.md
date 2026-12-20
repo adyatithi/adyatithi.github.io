@@ -3,7 +3,7 @@ title = "अनध्यायः"
 id = "anadhyAyaH~sAmavEda-upAkarma~3"
 id_display = "anadhyāyaḥ sāmaveda-upākarma 3"
 slug = "anadhyayah-samaveda-upakarma-3"
-source_path = "time_focus/adhyayana/relative_event/sAmavEda-upAkarma/offset__02/anadhyAyaH~sAmavEda-upAkarma~3.toml"
+source_path = "time_focus/adhyayana/relative_event/sAmavEda-upAkarma/offset__02/anadhyAyaH~sAmavEda-upAkarma~3.md"
 tags = ["AnadhyayanaDays", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

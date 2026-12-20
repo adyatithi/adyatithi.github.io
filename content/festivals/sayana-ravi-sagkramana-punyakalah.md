@@ -3,7 +3,7 @@ title = "सायन-रवि-सङ्क्रमण-पुण्यका�
 id = "sAyana-ravi-saGkramaNa-puNyakAlaH"
 id_display = "sāyana-ravi-saṅkramaṇa-puṇyakālaḥ"
 slug = "sayana-ravi-sagkramana-punyakalah"
-source_path = "time_focus/sankrAnti/description_only/sAyana-ravi-saGkramaNa-puNyakAlaH.toml"
+source_path = "time_focus/sankrAnti/description_only/sAyana-ravi-saGkramaNa-puNyakAlaH.md"
 tags = ["SunSankranti", "CommonFestivals"]
 category = ["Calendrical Specials"]
 

@@ -3,7 +3,7 @@ title = "पयोव्रतम्"
 id = "payOvratam"
 id_display = "payovratam"
 slug = "payovratam"
-source_path = "general/description_only/aditi-payOvratam.toml"
+source_path = "general/description_only/aditi-payOvratam.md"
 tags = ["Vratam", "SpecialPeriod", "LessCommonFestivals"]
 category = ["General Observances"]
 

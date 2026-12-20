@@ -3,7 +3,7 @@ title = "विषु-पुण्यकालः"
 id = "viSu-puNyakAlaH"
 id_display = "viṣu-puṇyakālaḥ"
 slug = "visu-punyakalah"
-source_path = "time_focus/sankrAnti/description_only/viSu-puNyakAlaH.toml"
+source_path = "time_focus/sankrAnti/description_only/viSu-puNyakAlaH.md"
 tags = ["SunSankranti", "CommonFestivals"]
 category = ["Calendrical Specials"]
 "references" = ["Smriti Muktaphalam SVR p. 267"]
@@ -27,7 +27,7 @@ shlokas = '''
 '''
 
 description_en = '''
-`viSu-puNyakAla` — equinox. For `viSu-puNyakAla` the 10 ghatikas preceding and succeeding the `saGkramaNa` forms a `puNyakAla`; in general, the ghatikas closer to the `puNyakAla` are even more sacred. 
+`viSu-puNyakAla` — equinox. For `viSu-puNyakAla` the 10 ghatikas preceding and succeeding the `saGkramaNa` forms a `puNyakAla`; in general, the ghatikas closer to the `puNyakAla` are even more sacred.
 
 While the `nirayana` `puNyakAla`-s are well known, marked by the transit of the Sun into various `rAzI`-s (which confer the name to the corresponding `saura` month), there are also `ayana`-s and `sAyana` `saGkramaNa`-s, which mark the position of the Sun above the Northern or Southern parts of the Earth. These determine the `Rtu`-s, and also the very famous `uttarAyaNa` and `dakSinAyana` (movement of the Sun towards North or South, respectively). While these two types of `puNyakAla`-s (`sAyana` and `nirayana`) coincided millennia ago, there has been a gradual precession of the equinoxes, owing to the nature of the Earth's rotation, causing the `sAyana` `saGkramaNa`-s to happen about 24 days before the `nirayana` `saGkramaNa`-s. In that era, `uttarAyaNa` coincided with `makara-saGkramaNa` and `dakSinAyana` coincided with `karkaTaka-saGkramaNa`, and the `mEsa` and `tulA` `saGkramaNa`-s corresponded to the equinoxes, when the Sun rises direct East (and sets direct West).
 

@@ -3,7 +3,7 @@ title = "kapālī tèppotsavam 1"
 id = "kapAlI_teppOtsavam~1"
 id_display = "kapālī tèppotsavam 1"
 slug = "kapali-teppotsavam-1"
-source_path = "temples/Tamil/relative_event/taippUcam/offset__-1/kapAlI_teppOtsavam~1.toml"
+source_path = "temples/Tamil/relative_event/taippUcam/offset__-1/kapAlI_teppOtsavam~1.md"
 tags = ["TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

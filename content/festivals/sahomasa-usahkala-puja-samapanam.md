@@ -3,7 +3,7 @@ title = "सहोमास-उषःकाल-पूजा-समापनम�
 id = "sahOmAsa-uSaHkAla-pUjA-samApanam"
 id_display = "sahomāsa-uṣaḥkāla-pūjā-samāpanam"
 slug = "sahomasa-usahkala-puja-samapanam"
-source_path = "general/description_only/sahOmAsa-uSaHkAla-pUjA-samApanam.toml"
+source_path = "general/description_only/sahOmAsa-uSaHkAla-pUjA-samApanam.md"
 tags = ["SpecialPuja", "CommonFestivals", "SpecialPeriodEnd"]
 category = ["General Observances"]
 

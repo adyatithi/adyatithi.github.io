@@ -3,9 +3,11 @@ title = "पाण्डव-निर्जला-एकादशी"
 id = "pANDava-nirjalA-EkAdazI"
 id_display = "pāṇḍava-nirjalā-ekādaśī"
 slug = "pandava-nirjala-ekadazi"
-source_path = "time_focus/monthly/ekAdashI/description_only/pANDava-nirjalA-EkAdazI.toml"
-tags = ["MonthlyVratam", "EkadashiVratam", "LessCommonFestivals"]
+source_path = "time_focus/monthly/ekAdashI/description_only/pANDava-nirjalA-EkAdazI.md"
+tags = ["MonthlyVratam", "EkadashiVratam"]
 category = ["Calendrical Specials"]
+"references" = ["Padma Puranam, Uttara Khanda, Adhyaya 51.57-60"]
+sources = ["Padma Purāṇa"]
 
 shlokas = '''
 वृषस्थे मिथुनस्थेऽर्के शुक्ला ह्येकादशी भवेत्।
@@ -56,6 +58,16 @@ shlokas = '''
 एतत्पुण्यं भवेत् तस्य यत्सुरैरपि दुर्लभम्॥४४॥
 एकादशीसमं नास्ति व्रतं पापप्रणाशनम्॥११८॥
 —श्रीपाद्मे महापुराणे पञ्चपञ्चाशत्साहस्र्यां संहितायामुत्तरखण्डे उमामहेश्वरसंवादे एकादश्युत्पत्ति-मुरवधो नाम चत्वारिंशोऽध्यायः॥४०॥
+
+पाद्मे उत्तरखण्डे—
+एकादश्यां निराहारो वर्जयिष्यामि वै जलम्॥५७॥
+केशवप्रीणनार्थाय अन्यदाचमनादृते।
+द्वादश्यां देवदेवेशः पूजनीयस्त्रिविक्रमः॥५८॥
+गंधैर्धूपैस्तथा पुष्पैर्वासोभिः प्रियदर्शनैः।
+पूजयित्वा विधानेन मंत्रमेतमुदीरयेत्॥५९॥
+देवदेव हृषीकेश संसारार्णवतारक।
+उदकुंभप्रदानेन नय मां परमां गतिम्॥६०॥
+—पद्मपुराणे उत्तरखण्डे ५१
 '''
 
 [names]

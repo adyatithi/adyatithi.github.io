@@ -3,7 +3,7 @@ title = "भ्रातृप्राप्ति-व्रतम्"
 id = "bhrAtRprApti-vratam"
 id_display = "bhrātṛprāpti-vratam"
 slug = "bhratrprapti-vratam"
-source_path = "general/description_only/bhrAtRprApti-vratam.toml"
+source_path = "general/description_only/bhrAtRprApti-vratam.md"
 tags = ["SpecialVratam", "Vratam", "SpecialPeriod", "LessCommonFestivals"]
 category = ["General Observances"]
 

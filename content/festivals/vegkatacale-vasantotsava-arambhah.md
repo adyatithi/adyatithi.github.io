@@ -3,7 +3,7 @@ title = "वेङ्कटाचले वसन्तोत्सव-प्र
 id = "vEGkaTAcalE_vasantOtsava-ArambhaH"
 id_display = "veṅkaṭācale vasantotsava-ārambhaḥ"
 slug = "vegkatacale-vasantotsava-arambhah"
-source_path = "temples/venkaTAchala/relative_event/vEGkaTAcalE_vasantOtsava-samApanam/offset__-2/vEGkaTAcalE_vasantOtsava-ArambhaH.toml"
+source_path = "temples/venkaTAchala/relative_event/vEGkaTAcalE_vasantOtsava-samApanam/offset__-2/vEGkaTAcalE_vasantOtsava-ArambhaH.md"
 tags = ["AndhraTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

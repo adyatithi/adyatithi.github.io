@@ -3,7 +3,7 @@ title = "★चूडामणि-चन्द्र-ग्रहणम् (क�
 id = "★cUDAmaNi-candra-grahaNam~(rAhupucchagrasta)"
 id_display = "★cūḍāmaṇi-candra-grahaṇam (rāhupucchagrasta)"
 slug = "cudamani-candra-grahanam-rahupucchagrasta"
-source_path = "time_focus/Eclipses/description_only/★cUDAmaNi-candra-grahaNam~(rAhupucchagrasta).toml"
+source_path = "time_focus/Eclipses/description_only/★cUDAmaNi-candra-grahaNam~(rAhupucchagrasta).md"
 tags = ["RareDays", "Eclipses"]
 category = ["Calendrical Specials"]
 

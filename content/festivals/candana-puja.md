@@ -3,7 +3,7 @@ title = "चन्दन-पूजा"
 id = "candana-pUjA"
 id_display = "candana-pūjā"
 slug = "candana-puja"
-source_path = "general/lunar_month/tithi/02/03/candana-pUjA.toml"
+source_path = "general/lunar_month/tithi/02/03/candana-pUjA.md"
 tags = ["LessCommonFestivals"]
 month = ["02. Vaiśākha"]
 tithi = ["Tṛtīyā"]
@@ -11,8 +11,8 @@ category = ["General Observances"]
 kaala = "मध्याह्नः"
 priority_rule = "paraviddha"
 timing_summary = "Vaiśākha (वैशाख) māsa, Śukla Pakṣa Tṛtīyā, at मध्याह्नः"
-"references" = ["Dharma Sindhu p.38"]
-sources = ["Dharmasindhu (Kāśīnātha Upādhyāya)"]
+"references" = ["Dharma Sindhu p.38", "Smriti Kaustubham p.109"]
+sources = ["Dharmasindhu (Kāśīnātha Upādhyāya)", "Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''
 यः करोति तृतीयायां कृष्णं चन्दन-भूषितम्।

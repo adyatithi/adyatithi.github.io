@@ -3,7 +3,7 @@ title = "काम-दहनम्"
 id = "kAma-dahanam"
 id_display = "kāma-dahanam"
 slug = "kama-dahanam"
-source_path = "general/lunar_month/tithi/12/14/kAma-dahanam.toml"
+source_path = "general/lunar_month/tithi/12/14/kAma-dahanam.md"
 tags = ["CommonFestivals", "PuranaEvents"]
 month = ["12. Phālguna"]
 tithi = ["Caturdaśī"]
@@ -22,7 +22,7 @@ shlokas = '''
 उक्तं च भविष्यत्पुराणे—
 यदा चतुर्दशी राजन् तपस्ये शुक्लपक्षके।
 अर्धरात्रियुता या वै दाहयोग्या हि सा तिथिः॥ इति।
-तृतीयचतुर्थपक्षयोरपि परा ग्राह्या। 
+तृतीयचतुर्थपक्षयोरपि परा ग्राह्या।
 तथा च स्कान्दे—
 दिनद्वये निशीथे चेद्वर्तते च चतुर्दशी।
 तथा परैव कर्तव्या दहने मन्मथस्य च॥ इति।

@@ -3,7 +3,7 @@ title = "आदित्यहस्त-योगः"
 id = "Adityahasta-yOgaH"
 id_display = "ādityahasta-yogaḥ"
 slug = "adityahasta-yogah"
-source_path = "time_focus/amrita-siddhi/description_only/Adityahasta-yOgaH.toml"
+source_path = "time_focus/amrita-siddhi/description_only/Adityahasta-yOgaH.md"
 tags = ["RareDays", "Combinations", "AmritaSiddhiYogaDays"]
 category = ["Calendrical Specials"]
 

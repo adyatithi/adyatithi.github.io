@@ -3,7 +3,7 @@ title = "सोमचित्रा-नक्तव्रत-योगः"
 id = "sOmacitrA-naktavrata-yOgaH"
 id_display = "somacitrā-naktavrata-yogaḥ"
 slug = "somacitra-naktavrata-yogah"
-source_path = "time_focus/nakta-vrata-yoga/description_only/sOmacitrA-naktavrata-yOgaH.toml"
+source_path = "time_focus/nakta-vrata-yoga/description_only/sOmacitrA-naktavrata-yOgaH.md"
 tags = ["RareDays", "Combinations", "NaktaVrataYogaDays"]
 category = ["Calendrical Specials"]
 

@@ -3,14 +3,14 @@ title = "वैशाख-मास-आरम्भः"
 id = "vaizAkha-mAsa-ArambhaH"
 id_display = "vaiśākha-māsa-ārambhaḥ"
 slug = "vaizakha-masa-arambhah"
-source_path = "time_focus/misc/lunar_month/tithi/02/01/vaizAkha-mAsa-ArambhaH.toml"
+source_path = "time_focus/misc/lunar_month/tithi/02/01/vaizAkha-mAsa-ArambhaH.md"
 tags = ["SpecialDays", "SpecialPeriodStart", "LessCommonFestivals"]
 month = ["02. Vaiśākha"]
 tithi = ["Pratipat"]
 category = ["Calendrical Specials"]
 timing_summary = "Vaiśākha (वैशाख) māsa, Śukla Pakṣa Pratipat"
-"references" = ["Skanda Puranam", "Purushartha Chintamani (Anandashrama), p. 7-10"]
-sources = ["Skanda Purāṇa", "Puruṣārthacintāmaṇi"]
+"references" = ["Skanda Puranam", "Purushartha Chintamani (Anandashrama), p. 7-10", "Smriti Kaustubham p.108-109"]
+sources = ["Skanda Purāṇa", "Puruṣārthacintāmaṇi", "Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''
 वैशाखे मासि यो दद्यात् तक्रं तापविनाशनम्॥४१॥
@@ -42,6 +42,26 @@ shlokas = '''
 वामनपुराणे—
 गन्धमाल्यानि च तथा वैशाखे सुरभीणि च।
 देयानि द्विजमुख्येभ्यो मधुसूदनतुष्टये॥ इति।
+
+वामनपुराणे—
+निक्षिप्य जलपात्रे तु प्राप्ते माधवसंज्ञके।
+माधवं येऽर्चयिष्यन्ति देवतास्ते नरा भुवि॥
+स्वर्णपात्रेऽथ वा रौप्ये ताम्रे वा मृन्मयेऽपि वा।
+तोयस्थं योऽर्चयेद्देवं शालग्रामशिलोद्भवम्।
+प्रतिमां यो महाभाग तस्य पुण्यमनन्तकम्॥
+
+पाद्मे—
+तुलसी कृष्णगौराख्या तयाभ्यर्च्य मधुद्विषम्।
+विशेषेण तु वैशाखे नरो नारायणो भवेत्॥
+एकभक्तमथो नक्तमयाचितमतन्द्रितः।
+माधवे मासि यः कुर्याल्लभते सर्वमीप्सितम्॥
+
+मदनरत्ने स्कान्दे—
+प्रपा कार्या च वैशाखे देवे देया गलन्तिका।
+उपानद्व्यजनच्छत्रसूक्ष्मवासांसि चन्दनम्॥
+जलपात्राणि देयानि तथा पुष्पगृहाणि च।
+पानकानि च पित्र्याणि द्राक्षा रम्भाफलान्यपि॥
+—स्मृतिकौस्तुभे
 '''
 
 description_en = '''

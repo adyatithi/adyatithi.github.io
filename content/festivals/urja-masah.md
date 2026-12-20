@@ -3,7 +3,7 @@ title = "ऊर्ज-मासः"
 id = "Urja-mAsaH"
 id_display = "ūrja-māsaḥ"
 slug = "urja-masah"
-source_path = "time_focus/Rtu/tropical-ayanAdi/description_only/Urja-mAsaH.toml"
+source_path = "time_focus/Rtu/tropical-ayanAdi/description_only/Urja-mAsaH.md"
 tags = ["SunSankranti", "CommonFestivals"]
 category = ["Calendrical Specials"]
 "references" = ["Smriti Muktaphalam SVR p. 267"]
@@ -18,9 +18,9 @@ shlokas = '''
 —वैद्यनाथ-दीक्षितीये स्मृतिमुक्ताफले आह्निक-काण्डः (पूर्वभागः)
 
 मधुश्च माधवश्च वासन्तिकावृतू
-शुक्रश्च शुचिश्च ग्रैष्मावृतू 
-नभश्च नभस्यश्च वार्‌षिकावृतू 
-इषश्चोर्जश्च शारदावृतू 
+शुक्रश्च शुचिश्च ग्रैष्मावृतू
+नभश्च नभस्यश्च वार्‌षिकावृतू
+इषश्चोर्जश्च शारदावृतू
 सहश्च सहस्यश्च हैमन्तिकावृतू
 तपश्च तपस्यश्च शैशिरावृतू
 —तैत्तिरीय-संहितायां ४-४-११

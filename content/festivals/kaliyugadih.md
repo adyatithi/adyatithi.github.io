@@ -3,7 +3,7 @@ title = "कलियुगादिः"
 id = "kaliyugAdiH"
 id_display = "kaliyugādiḥ"
 slug = "kaliyugadih"
-source_path = "time_focus/yugAdiH/lunar_month/tithi/11/30/kaliyugAdiH.toml"
+source_path = "time_focus/yugAdiH/lunar_month/tithi/11/30/kaliyugAdiH.md"
 tags = ["YugadiDays", "LessCommonFestivals"]
 month = ["11. Māgha"]
 tithi = ["Amāvāsyā"]
@@ -11,8 +11,8 @@ category = ["Calendrical Specials"]
 kaala = "अपराह्णः"
 priority_rule = "vyaapti"
 timing_summary = "Māgha (माघ) māsa, Kṛṣṇa Pakṣa Amāvāsyā, at अपराह्णः"
-"references" = ["`vaidyanAtha-dIkSitIyam`", "Purushartha Chintamani p. 507"]
-sources = ["Smṛtimuktāphala (Vaidyanātha Dīkṣita)", "Puruṣārthacintāmaṇi"]
+"references" = ["`vaidyanAtha-dIkSitIyam`", "Purushartha Chintamani p. 507", "Smriti Kaustubham p.110-112"]
+sources = ["Smṛtimuktāphala (Vaidyanātha Dīkṣita)", "Puruṣārthacintāmaṇi", "Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''
 स्मृत्यन्तरे—
@@ -24,7 +24,7 @@ shlokas = '''
 कृतं श्राद्धं विधानेन मन्वादिषु युगादिषु॥
 हायनानि द्विसाहस्रं पितॄणां तृप्तिदं भवेत्।
 आसु स्नानं जपो होमः पुण्यानन्त्याय कल्पते॥
-महाभारतेऽपि— 
+महाभारतेऽपि—
 या मन्वाद्या युगाद्याश्च तिथयस्तासु मानवः।
 स्नात्वा भुक्त्वा च दत्त्वा च तदनन्तफलं लभेत्॥
 कालादर्शेऽपि—
@@ -35,6 +35,19 @@ shlokas = '''
 पुरुषार्थचिन्तामणौ मनुः—
 सहस्रगुणितं दानं भवेद्दत्तं युगादिषु।
 कर्म श्राद्धादिकं चैव तथा मन्वन्तरादिषु॥
+
+भविष्ये—
+द्वे शुक्ले द्वे तथा कृष्णे युगादी कवयो विदुः।
+शुक्ले पूर्वाह्निके ज्ञेये कृष्णे चैवापराह्निके॥
+
+पुलस्त्यः—
+अयनद्वितये श्राद्धं विषुवद्वितये तथा।
+युगादिषु च सर्वासु पिण्डनिर्वपणादृते॥
+
+स्मृतिचन्द्रिकायाम् (अधिमासे)—
+युगादिकं मासिकं च श्राद्धं चापरपक्षिकम्।
+मन्वादिकं तैर्थिकं च कुर्यान्मासद्वयेऽपि च॥
+—स्मृतिकौस्तुभे
 '''
 
 description_en = '''

@@ -3,7 +3,7 @@ title = "आषाढ (कर्कट) अमावास्या"
 id = "ASADha_(karkaTa)_amAvAsyA"
 id_display = "āṣāḍha (karkaṭa) amāvāsyā"
 slug = "asadha-karkata-amavasya"
-source_path = "time_focus/monthly/amAvAsyA/description_only/ASADha_(karkaTa)_amAvAsyA.toml"
+source_path = "time_focus/monthly/amAvAsyA/description_only/ASADha_(karkaTa)_amAvAsyA.md"
 tags = ["AmavasyaDays", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

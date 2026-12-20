@@ -3,7 +3,7 @@ title = "ब्रह्म-कल्पादिः"
 id = "brahma-kalpAdiH"
 id_display = "brahma-kalpādiḥ"
 slug = "brahma-kalpadih"
-source_path = "time_focus/kalpAdiH/lunar_month/tithi/12/18/brahma-kalpAdiH.toml"
+source_path = "time_focus/kalpAdiH/lunar_month/tithi/12/18/brahma-kalpAdiH.md"
 tags = ["KalpadiDays", "LessCommonFestivals"]
 month = ["12. Phālguna"]
 tithi = ["Tṛtīyā"]
@@ -11,7 +11,7 @@ category = ["Calendrical Specials"]
 kaala = "अपराह्णः"
 priority_rule = "vyaapti"
 timing_summary = "Phālguna (फाल्गुन) māsa, Kṛṣṇa Pakṣa Tṛtīyā, at अपराह्णः"
-"references" = ["Smriti Kaustubham p.87--88"]
+"references" = ["Smriti Kaustubham p.87-88"]
 sources = ["Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''

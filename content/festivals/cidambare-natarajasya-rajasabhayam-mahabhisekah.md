@@ -3,7 +3,7 @@ title = "चिदम्बरे नटराजस्य राजसभाय
 id = "cidambarE_naTarAjasya_rAjasabhAyAM_mahAbhiSEkaH"
 id_display = "cidambare naṭarājasya rājasabhāyāṃ mahābhiṣekaḥ"
 slug = "cidambare-natarajasya-rajasabhayam-mahabhisekah"
-source_path = "temples/Tamil/relative_event/naTarAjar_An2i_tirumaJcan2am/offset__00/cidambarE_naTarAjasya_rAjasabhAyAM_mahAbhiSEkaH.toml"
+source_path = "temples/Tamil/relative_event/naTarAjar_An2i_tirumaJcan2am/offset__00/cidambarE_naTarAjasya_rAjasabhAyAM_mahAbhiSEkaH.md"
 tags = ["TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

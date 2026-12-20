@@ -3,7 +3,7 @@ title = "भीष्माष्टमी"
 id = "bhISmASTamI"
 id_display = "bhīṣmāṣṭamī"
 slug = "bhismastami"
-source_path = "mahApuruSha/xatra/lunar_month/tithi/11/08/bhISmASTamI.toml"
+source_path = "mahApuruSha/xatra/lunar_month/tithi/11/08/bhISmASTamI.md"
 tags = ["SpecialPuja", "CommonFestivals", "CommonFestivals"]
 tradition = ["Kings & Dynasties"]
 month = ["11. Māgha"]
@@ -12,10 +12,10 @@ category = ["Mahāpuruṣa Observances"]
 kaala = "मध्याह्नः"
 priority_rule = "puurvaviddha"
 timing_summary = "Māgha (माघ) māsa, Śukla Pakṣa Aṣṭamī, at मध्याह्नः"
-"references" = ["Smriti Kaustubha p.480", "Laugakshi Smriti", "Padma Puranam"]
-sources = ["Smṛtikaustubha (Anantadeva)", "Laugakshi Smriti", "Padma Purāṇa"]
+"references" = ["Mahābhārata (Kumbhakonam recension) 12.46.3–4", "Smriti Kaustubham p.480", "Laugakshi Smriti", "Padma Puranam"]
+sources = ["Mahābhārata (Kumbhakonam recension) 12.46.3–4", "Smṛtikaustubha (Anantadeva)", "Laugakshi Smriti", "Padma Purāṇa"]
 
-shlokas = '''
+shlokas = """
 माघमासि सिताष्टम्यां सलिले भीष्मतर्पणम्।
 श्राद्धं च ये नराः कुर्युस्ते स्युः सन्ततिभागिनः॥
 अष्टमीदिवसे चैव भीष्मतर्पणमाचरेत्।
@@ -45,7 +45,13 @@ shlokas = '''
 प्रार्थना—
 भीष्मः शान्तनवो वीरः सत्यवादी जितेन्द्रियः।
 आभिरद्भिरवाप्नोतु पुत्रपौत्रोचिताः क्रियाः॥
-'''
+प्रवृत्तमात्रे त्वयनमुत्तरेण दिवाकरे ।
+`शुक्लपक्षस्य चाष्टम्यां माघमासस्य पार्थिव॥१२-४६-३॥
+प्राजापत्ये च नक्षत्रे मध्यं प्राप्ते दिवाकरे ।'
+समावेशयदात्मानमात्मन्येव समाहितः॥१२-४६-४॥
+—महाभारते (कुम्भघोण-संस्करणम्)
+\u002B++(Mahābhārata: Bhīṣma composed himself and gave up the body when uttarāyaṇa had just begun, on Māgha śukla aṣṭamī, in the Prājāpatya (Rohiṇī) nakṣatra, the sun at the meridian. These two verses are in a passage the Kumbhakonam text marks as additional)+++
+"""
 
 description_en = '''
 Bhishma obtained mukti on this day; offer tarpana to Bhishma (even those with parents). Brings health, long life and harmony in family.

@@ -3,7 +3,7 @@ title = "माघ-अष्टका-श्राद्धम्"
 id = "mAgha-aSTakA-zrAddham"
 id_display = "māgha-aṣṭakā-śrāddham"
 slug = "magha-astaka-zraddham"
-source_path = "devatA/pitR/lunar_month/tithi/11/23/mAgha-aSTakA-zrAddham.toml"
+source_path = "devatA/pitR/lunar_month/tithi/11/23/mAgha-aSTakA-zrAddham.md"
 tags = ["ShannavatiDays", "LessCommonFestivals"]
 devata = ["Pitṛ (Ancestral)"]
 month = ["11. Māgha"]
@@ -31,7 +31,7 @@ shlokas = '''
 इति तिस्रोऽष्टकास्तासु श्राद्धं कुर्वीत पार्वणम्।
 आश्वलायनः—
 हेमन्तशिशिरर्त्वोस्तु चतुर्णामपि सत्तमैः।
-समर्थैरष्टका कार्या कृष्णानामष्टमीषु च। 
+समर्थैरष्टका कार्या कृष्णानामष्टमीषु च।
 एकस्यां हि त्वशक्तेन कार्या गृह्यस्य वर्त्मना इति।
 बोधायनोऽपि—
 उपरिष्टान् माघ्याः पौर्णमास्या अपरपक्षस्य सप्तम्यामष्टम्यां नवम्यामिति क्रियेतापि वाऽष्टम्यामेव इति।

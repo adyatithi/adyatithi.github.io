@@ -3,7 +3,7 @@ title = "गुरु-अनुराधा-नक्तव्रत-योग�
 id = "guru-anurAdhA-naktavrata-yOgaH"
 id_display = "guru-anurādhā-naktavrata-yogaḥ"
 slug = "guru-anuradha-naktavrata-yogah"
-source_path = "time_focus/nakta-vrata-yoga/description_only/guru-anurAdhA-naktavrata-yOgaH.toml"
+source_path = "time_focus/nakta-vrata-yoga/description_only/guru-anurAdhA-naktavrata-yOgaH.md"
 tags = ["RareDays", "Combinations", "NaktaVrataYogaDays"]
 category = ["Calendrical Specials"]
 

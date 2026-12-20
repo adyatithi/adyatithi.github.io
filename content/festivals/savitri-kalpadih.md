@@ -3,7 +3,7 @@ title = "सावित्री-कल्पादिः"
 id = "sAvitrI-kalpAdiH"
 id_display = "sāvitrī-kalpādiḥ"
 slug = "savitri-kalpadih"
-source_path = "time_focus/kalpAdiH/lunar_month/tithi/08/22/sAvitrI-kalpAdiH.toml"
+source_path = "time_focus/kalpAdiH/lunar_month/tithi/08/22/sAvitrI-kalpAdiH.md"
 tags = ["KalpadiDays", "LessCommonFestivals"]
 month = ["08. Kārtika"]
 tithi = ["Saptamī"]
@@ -11,7 +11,7 @@ category = ["Calendrical Specials"]
 kaala = "अपराह्णः"
 priority_rule = "vyaapti"
 timing_summary = "Kārtika (कार्तिक) māsa, Kṛṣṇa Pakṣa Saptamī, at अपराह्णः"
-"references" = ["Smriti Kaustubham p.87--88"]
+"references" = ["Smriti Kaustubham p.87-88"]
 sources = ["Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''

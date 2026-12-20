@@ -3,7 +3,7 @@ title = "तपो-मासः/शिशिरऋतुः/उत्तरा�
 id = "tapO-mAsaH_or_ziziraRtuH"
 id_display = "tapo-māsaḥ òr śiśiraṛtuḥ"
 slug = "tapo-masah-or-zizirartuh"
-source_path = "time_focus/Rtu/tropical-ayanAdi/description_only/tapO-mAsaH_or_ziziraRtuH.toml"
+source_path = "time_focus/Rtu/tropical-ayanAdi/description_only/tapO-mAsaH_or_ziziraRtuH.md"
 tags = ["SunSankranti", "CommonFestivals"]
 category = ["Calendrical Specials"]
 "references" = ["Smriti Muktaphalam SVR p. 267"]
@@ -18,16 +18,16 @@ shlokas = '''
 —वैद्यनाथ-दीक्षितीये स्मृतिमुक्ताफले आह्निक-काण्डः (पूर्वभागः)
 
 मधुश्च माधवश्च वासन्तिकावृतू
-शुक्रश्च शुचिश्च ग्रैष्मावृतू 
-नभश्च नभस्यश्च वार्‌षिकावृतू 
-इषश्चोर्जश्च शारदावृतू 
+शुक्रश्च शुचिश्च ग्रैष्मावृतू
+नभश्च नभस्यश्च वार्‌षिकावृतू
+इषश्चोर्जश्च शारदावृतू
 सहश्च सहस्यश्च हैमन्तिकावृतू
 तपश्च तपस्यश्च शैशिरावृतू
 —तैत्तिरीय-संहितायां ४-४-११
 '''
 
 description_en = '''
-Beginning of `tapO-mAsaH`, marked by the transit of Sun into into the 11th division of the tropical zodiac.  Also marks the end of `hEmantaRtuH` and the beginning of `ziziraRtuH`. While `nirayana saGkrAnti`'s are widely observed, tropical `saGkrAnti`'s are also equally sacred, and have similar `puNyakAla`s associated with them.  
+Beginning of `tapO-mAsaH`, marked by the transit of Sun into into the 11th division of the tropical zodiac.  Also marks the end of `hEmantaRtuH` and the beginning of `ziziraRtuH`. While `nirayana saGkrAnti`'s are widely observed, tropical `saGkrAnti`'s are also equally sacred, and have similar `puNyakAla`s associated with them.
 Importantly, this also marks the beginning of `uttarAyaNam`, and the end of `dakSiNAyanam`. This also marks the winter solstice. While `nirayana saGkrAnti`'s are widely observed, tropical `saGkrAnti`'s are also equally sacred, and have similar `puNyakAla`s associated with them.
 '''
 
