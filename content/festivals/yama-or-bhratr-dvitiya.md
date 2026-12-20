@@ -3,7 +3,7 @@ title = "यम/भ्रातृ-द्वितीया"
 id = "yama_or_bhrAtR-dvitIyA"
 id_display = "yama òr bhrātṛ-dvitīyā"
 slug = "yama-or-bhratr-dvitiya"
-source_path = "general/lunar_month/tithi/08/02/yama_or_bhrAtR-dvitIyA.toml"
+source_path = "general/lunar_month/tithi/08/02/yama_or_bhrAtR-dvitIyA.md"
 tags = ["CommonFestivals"]
 month = ["08. Kārtika"]
 tithi = ["Dvitīyā"]
@@ -14,7 +14,7 @@ timing_summary = "Kārtika (कार्तिक) māsa, Śukla Pakṣa Dvitīy
 "references" = ["Skanda Puranam", "Narada Puranam"]
 sources = ["Skanda Purāṇa", "Nārada Purāṇa"]
 
-shlokas = '''
+shlokas = """
 कार्तिके शुक्लपक्षस्य द्वितीयायां युधिष्ठिर।
 यमो यमुनया पूर्वं भोजितः स्वगृहे तदा॥१८॥
 द्वितीयायां महोत्सर्गे नारकीयाश्च तर्पिताः।
@@ -63,6 +63,8 @@ shlokas = '''
 तस्मान्निजगृहे विप्र न भोक्तव्यं ततो बुधैः॥३४॥
 स्नेहेन भगिनीहस्ताद्भोक्तव्यं बलवर्धनम्।
 ऊर्जे शुक्लद्वितीयायां पूजितस्तर्पितो यमः॥३९॥
+महिषासनमारूढो दंडमुद्गरभृत्प्रभुः।
+वेष्टितः किंकरैर्हृष्टैस्तस्मै याम्यात्मने नमः॥३६॥
 ...
 यमुनोवाच—
 प्रतिवर्षं समागच्छ भोजनार्थं तु मद्गृहे॥५०॥
@@ -115,7 +117,13 @@ shlokas = '''
 कार्तिके तु विशेषेण धात्रीछायां समाश्रितः॥७२॥।
 भोजनं कुरुते यस्तु स वैकुण्ठमवाप्नुयात्॥७३॥।
 —इति श्रीस्कान्दे महापुराण एकाशीतिसाहस्र्यां संहितायां द्वितीये वैष्णवखण्डे कार्तिकमासमाहात्म्ये यमद्वितीयामाहात्म्यवर्णनं नामैकादशोऽध्यायः॥११॥
-'''
+
+यमार्घ्यम्—
+एह्येहि मार्तण्डज पाशहस्त यमान्तकालोक धरामरेश।
+भ्रातुर्द्वितीया कृतदेवपूजां गृहाण च अर्घ्यं भगवन् नमस्ते॥
+यमाय नमः इदमर्घ्यम्।
+\u002B++(Source not traced; current in various sources.)+++
+"""
 
 description_en = '''
 The details of Yama Dvitiya are propounded in both Narada Purana and Skanda Purana. In Skanda Purana,Nārada asks Brahmā about a vrata that protects one from death, and Brahmā replies that the Yama Dvitīyā, performed on the second day of the bright fortnight of Kārttika, is the most effective. After an early morning bath, worship of deities (Brahmā, Viṣṇu, Rudra, and Sarasvatī), and the gifting of a cow or footwear to a learned Brāhmaṇa, one must visit his sister’s home, bow to her, and partake food prepared by her. One should also worship Yama, by chanting His 10 names.

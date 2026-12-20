@@ -3,7 +3,7 @@ title = "सङ्क्रमण-दिन-पूर्वाह्ण-पु�
 id = "saGkramaNa-dina-pUrvAhNa-puNyakAlaH"
 id_display = "saṅkramaṇa-dina-pūrvāhṇa-puṇyakālaḥ"
 slug = "sagkramana-dina-purvahna-punyakalah"
-source_path = "time_focus/sankrAnti/description_only/saGkramaNa-dina-pUrvAhNa-puNyakAlaH.toml"
+source_path = "time_focus/sankrAnti/description_only/saGkramaNa-dina-pUrvAhNa-puNyakAlaH.md"
 tags = ["SunSankranti", "CommonFestivals"]
 category = ["Calendrical Specials"]
 

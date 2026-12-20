@@ -3,7 +3,7 @@ title = "सोमश्रवण-योगः"
 id = "sOmazravaNa-yOgaH"
 id_display = "somaśravaṇa-yogaḥ"
 slug = "somazravana-yogah"
-source_path = "time_focus/amrita-siddhi/description_only/sOmazravaNa-yOgaH.toml"
+source_path = "time_focus/amrita-siddhi/description_only/sOmazravaNa-yOgaH.md"
 tags = ["RareDays", "Combinations", "AmritaSiddhiYogaDays"]
 category = ["Calendrical Specials"]
 

@@ -3,7 +3,7 @@ title = "रवि-सङ्क्रमण-पुण्यकालः"
 id = "ravi-saGkramaNa-puNyakAlaH"
 id_display = "ravi-saṅkramaṇa-puṇyakālaḥ"
 slug = "ravi-sagkramana-punyakalah"
-source_path = "time_focus/sankrAnti/description_only/ravi-saGkramaNa-puNyakAlaH.toml"
+source_path = "time_focus/sankrAnti/description_only/ravi-saGkramaNa-puNyakAlaH.md"
 tags = ["SunSankranti", "CommonFestivals"]
 category = ["Calendrical Specials"]
 

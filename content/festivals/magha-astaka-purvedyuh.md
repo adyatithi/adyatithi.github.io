@@ -3,7 +3,7 @@ title = "माघ-अष्टका-पूर्वेद्युः"
 id = "mAgha-aSTakA-pUrvEdyuH"
 id_display = "māgha-aṣṭakā-pūrvedyuḥ"
 slug = "magha-astaka-purvedyuh"
-source_path = "devatA/pitR/relative_event/mAgha-aSTakA-zrAddham/offset__-1/mAgha-aSTakA-pUrvEdyuH.toml"
+source_path = "devatA/pitR/relative_event/mAgha-aSTakA-zrAddham/offset__-1/mAgha-aSTakA-pUrvEdyuH.md"
 tags = ["ShannavatiDays", "LessCommonFestivals"]
 devata = ["Pitṛ (Ancestral)"]
 category = ["Devatā Observances"]
@@ -26,7 +26,7 @@ shlokas = '''
 इति तिस्रोऽष्टकास्तासु श्राद्धं कुर्वीत पार्वणम्।
 आश्वलायनः—
 हेमन्तशिशिरर्त्वोस्तु चतुर्णामपि सत्तमैः।
-समर्थैरष्टका कार्या कृष्णानामष्टमीषु च। 
+समर्थैरष्टका कार्या कृष्णानामष्टमीषु च।
 एकस्यां हि त्वशक्तेन कार्या गृह्यस्य वर्त्मना इति।
 बोधायनोऽपि—
 उपरिष्टान् माघ्याः पौर्णमास्या अपरपक्षस्य सप्तम्यामष्टम्यां नवम्यामिति क्रियेतापि वाऽष्टम्यामेव इति।

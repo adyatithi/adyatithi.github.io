@@ -3,7 +3,7 @@ title = "विजया-भानुसप्तमी★"
 id = "vijayA~bhAnusaptamI★"
 id_display = "vijayā bhānusaptamī★"
 slug = "vijaya-bhanusaptami-1"
-source_path = "time_focus/tithi-vara-combinations/description_only/vijayA~bhAnusaptamI★.toml"
+source_path = "time_focus/tithi-vara-combinations/description_only/vijayA~bhAnusaptamI★.md"
 tags = ["RareDays", "Combinations"]
 category = ["Calendrical Specials"]
 

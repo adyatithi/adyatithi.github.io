@@ -3,7 +3,7 @@ title = "एकादशीसामान्यनियमाः"
 id = "EkAdazI-sAmAnya-niyamAH"
 id_display = "ekādaśī-sāmānya-niyamāḥ"
 slug = "ekadazi-samanya-niyamah"
-source_path = "time_focus/monthly/ekAdashI/description_only/EkAdazI-sAmAnya-niyamAH.toml"
+source_path = "time_focus/monthly/ekAdashI/description_only/EkAdazI-sAmAnya-niyamAH.md"
 tags = ["MonthlyVratam", "EkadashiVratam", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

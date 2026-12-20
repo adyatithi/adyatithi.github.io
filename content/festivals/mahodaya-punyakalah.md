@@ -3,7 +3,7 @@ title = "महोदय-पुण्यकालः"
 id = "mahOdaya-puNyakAlaH"
 id_display = "mahodaya-puṇyakālaḥ"
 slug = "mahodaya-punyakalah"
-source_path = "time_focus/special-tithis/description_only/mahOdaya-puNyakAlaH.toml"
+source_path = "time_focus/special-tithis/description_only/mahOdaya-puNyakAlaH.md"
 tags = ["RareDays", "Combinations"]
 category = ["Calendrical Specials"]
 

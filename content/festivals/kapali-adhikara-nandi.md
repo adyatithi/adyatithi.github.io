@@ -3,7 +3,7 @@ title = "कपाल्यधिकार-नन्दी"
 id = "kapAlI_adhikAra_nandi"
 id_display = "kapālī adhikāra nandi"
 slug = "kapali-adhikara-nandi"
-source_path = "temples/Tamil/relative_event/kar2pagAmbAL–kapAlIzvarar_tirukkalyANam/offset__-7/kapAlI_adhikAra_nandi.toml"
+source_path = "temples/Tamil/relative_event/kar2pagAmbAL–kapAlIzvarar_tirukkalyANam/offset__-7/kapAlI_adhikAra_nandi.md"
 tags = ["TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

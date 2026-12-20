@@ -3,7 +3,7 @@ title = "kapālī pallakku vil̤ā"
 id = "kapAlI_pallakku_vizhA"
 id_display = "kapālī pallakku vil̤ā"
 slug = "kapali-pallakku-vizha"
-source_path = "temples/Tamil/relative_event/kar2pagAmbAL–kapAlIzvarar_tirukkalyANam/offset__-4/kapAlI_pallakku_vizhA.toml"
+source_path = "temples/Tamil/relative_event/kar2pagAmbAL–kapAlIzvarar_tirukkalyANam/offset__-4/kapAlI_pallakku_vizhA.md"
 tags = ["TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

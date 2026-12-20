@@ -3,20 +3,20 @@ title = "त्रिपुष्कर-योगः"
 id = "tripuSkara-yOgaH~0"
 id_display = "tripuṣkara-yogaḥ 0"
 slug = "tripuskara-yogah-0"
-source_path = "time_focus/yoga_intersections/tripuSkara-yOgaH~0.toml"
+source_path = "time_focus/yoga_intersections/tripuSkara-yOgaH~0.md"
 tags = ["RareDays", "Combinations"]
 category = ["Calendrical Specials"]
 "references" = ["SmritiMuktaPhalam Part 5, SVR"]
 sources = ["Smṛtimuktāphala (Vaidyanātha Dīkṣita)"]
 
 shlokas = '''
-त्रिपादर्क्षं तिथिर्भद्रा भौमार्कशनिवासरे। 
+त्रिपादर्क्षं तिथिर्भद्रा भौमार्कशनिवासरे।
 तदा त्रिपुष्करो योगो द्वयोर्योगे द्विपुष्करः॥
 —ज्योतिषे
 यदा भद्रतिथीनां स्यात् पापवारेण संयुतिः।
 खण्डक्षितीशयोगश्चेत् स त्रियोगस्त्रिपुष्करः॥
 द्वितीयासप्तमीद्वादशीनां भद्रतिथीनां कृत्तिकापुनर्वसूत्तरफल्गुनीविशाखोत्तराषाढा पूर्वभाद्रपदा नक्षत्राणां भानुभौमशनैश्चरवाराणां च त्रयाणां मेलने त्रिपुष्करम्।
-द्वयोर्मेलने द्विपुष्करम्। 
+द्वयोर्मेलने द्विपुष्करम्।
 भद्रा त्रिपदनक्षत्रं भानुभौमार्किवासराः।
 त्रिपुष्करा इति ख्यातास्तत्र तूनं न कारयेत्॥
 —इति स्मरणात्

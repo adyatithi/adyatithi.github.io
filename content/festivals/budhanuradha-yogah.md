@@ -3,7 +3,7 @@ title = "बुधानुराधा-योगः"
 id = "budhAnurAdhA-yOgaH"
 id_display = "budhānurādhā-yogaḥ"
 slug = "budhanuradha-yogah"
-source_path = "time_focus/amrita-siddhi/description_only/budhAnurAdhA-yOgaH.toml"
+source_path = "time_focus/amrita-siddhi/description_only/budhAnurAdhA-yOgaH.md"
 tags = ["RareDays", "Combinations", "AmritaSiddhiYogaDays"]
 category = ["Calendrical Specials"]
 

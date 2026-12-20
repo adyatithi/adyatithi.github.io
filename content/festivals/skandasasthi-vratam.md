@@ -3,7 +3,7 @@ title = "स्कन्दषष्ठी-व्रतम्"
 id = "skandaSaSThI-vratam"
 id_display = "skandaṣaṣṭhī-vratam"
 slug = "skandasasthi-vratam"
-source_path = "devatA/kaumAra/description_only/skandaSaSThI-vratam.toml"
+source_path = "devatA/kaumAra/description_only/skandaSaSThI-vratam.md"
 tags = ["MonthlyVratam", "ShashthiVratam", "LessCommonFestivals"]
 devata = ["Kaumāra (Skanda/Murugan)"]
 category = ["Devatā Observances"]
@@ -30,7 +30,7 @@ shlokas = '''
 स लब्ध्वा वाञ्छितं सर्वं शिवलोकमनुत्तमम्।
 प्राप्य मोक्षं व्रजत्यन्ते गुहस्यैव प्रसादतः॥१०॥
 त्रीणि व्रतानि यो मर्त्यश्चरति स्कन्दसम्मतम्।
-माहात्म्यं तस्य को वेत्ति गुहतुल्यस्य भूसुराः॥११॥ 
+माहात्म्यं तस्य को वेत्ति गुहतुल्यस्य भूसुराः॥११॥
 श्री स्कान्दे महापुराणे शङ्करसंहितायां शिवरहस्यखण्डे उपदेशकाण्डे सप्तत्रिंशोऽध्याये
 
 अस्यां हि श्रीः समायुक्तः यस्मात् स्कन्दोऽभवत् पुरा।

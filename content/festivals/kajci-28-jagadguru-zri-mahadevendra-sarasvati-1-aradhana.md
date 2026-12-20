@@ -3,7 +3,7 @@ title = "काञ्ची २८ जगद्गुरु-श्री-मह�
 id = "kAJcI_28_jagadguru_zrI~mahAdEvEndra_sarasvatI_1_ArAdhanA"
 id_display = "kāñcī 28 jagadguru śrī mahādevendra sarasvatī 1 ārādhanā"
 slug = "kajci-28-jagadguru-zri-mahadevendra-sarasvati-1-aradhana"
-source_path = "mahApuruSha/kAnchI-maTha/lunar_month/tithi/08/25/kAJcI_28_jagadguru_zrI~mahAdEvEndra_sarasvatI_1_ArAdhanA.toml"
+source_path = "mahApuruSha/kAnchI-maTha/lunar_month/tithi/08/25/kAJcI_28_jagadguru_zrI~mahAdEvEndra_sarasvatI_1_ArAdhanA.md"
 tags = ["KanchiAradhanaDays", "LessCommonFestivals"]
 tradition = ["Kāñcī Maṭha"]
 month = ["08. Kārtika"]
@@ -18,7 +18,7 @@ sources = ["Puṇyaślokamañjarī", "kamakoti.org"]
 shlokas = '''
 भद्राचलाभिजनभानुसुतः स शेष-
 णार्योऽभिमण्ड्य पदम् आदिमदेशिकस्य।
-रौद्रिण्यनूर्जदशमि प्रशमीन्द्रगम्यं 
+रौद्रिण्यनूर्जदशमि प्रशमीन्द्रगम्यं
 प्रापत् पदं प्रणिहितेः परमामृताख्यम्॥५७॥
 —पुण्यश्लोकमञ्जरी
 '''

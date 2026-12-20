@@ -3,7 +3,7 @@ title = "धनुर्मास-उषःकाल-पूजारम्भः
 id = "dhanurmAsa-uSaHkAla-pUjA"
 id_display = "dhanurmāsa-uṣaḥkāla-pūjā"
 slug = "dhanurmasa-usahkala-puja"
-source_path = "general/description_only/dhanurmAsa-uSaHkAla-pUjA.toml"
+source_path = "general/description_only/dhanurmAsa-uSaHkAla-pUjA.md"
 tags = ["SpecialPuja", "CommonFestivals", "SpecialPeriodEnd"]
 category = ["General Observances"]
 

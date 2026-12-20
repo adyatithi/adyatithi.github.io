@@ -3,10 +3,10 @@ title = "अक्षय-तृतीया (अलभ्यम्–बुध-�
 id = "akSaya-tRtIyA~(alabhyam–budha-rOhiNI)"
 id_display = "akṣaya-tṛtīyā (alabhyam–budha-rohiṇī)"
 slug = "aksaya-trtiya-alabhyambudha-rohini"
-source_path = "general/description_only/akSaya-tRtIyA~(alabhyam–budha-rOhiNI).toml"
+source_path = "general/description_only/akSaya-tRtIyA~(alabhyam–budha-rOhiNI).md"
 tags = ["CommonFestivals"]
 category = ["General Observances"]
-"references" = ["Smriti Kaustubha p.109-110"]
+"references" = ["Smriti Kaustubham p.109-110"]
 sources = ["Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''
@@ -51,13 +51,13 @@ shlokas = '''
 श्रद्धापूर्वं तृतीयायां दत्तं च विभवं विना।
 इत्येतत्ते समाख्यातं श्रूयतामत्र यो विधिः॥१५॥
 तृतीयां च समासाद्य स्नात्वा सन्तर्प्य देवताः।
-एकभक्तं तदा कुर्याद्वासुदेवं प्रपूजयेत्॥१६॥ 
+एकभक्तं तदा कुर्याद्वासुदेवं प्रपूजयेत्॥१६॥
 उदकुम्भान्सकरकान्सान्नान्सर्वरसैः सह।
-ग्रैष्मिकं सर्वमेवात्र सस्यं दाने प्रशस्यते॥१७॥ 
+ग्रैष्मिकं सर्वमेवात्र सस्यं दाने प्रशस्यते॥१७॥
 छत्रोपानत्प्रदानं च गोभूकाश्वनवाससाम्।
-यद्यदिष्टतमं चान्यत्तद्देयमविशङ्कया॥१८॥ 
+यद्यदिष्टतमं चान्यत्तद्देयमविशङ्कया॥१८॥
 एतत्ते सर्वमाख्यातं किमन्यच्छ्रोतुमिच्छसि।
-अनाख्येयं न मे किञ्चिदस्ति स्वस्त्यस्तु तेऽनघ॥१९॥ 
+अनाख्येयं न मे किञ्चिदस्ति स्वस्त्यस्तु तेऽनघ॥१९॥
 अस्यां तिथौ क्षयमुपैति हुतं न दत्तं
 तेनाक्षयेति कथिता मुनिभिस्तृतीया।
 उद्दिश्य दैवतपितॄन्क्रियते मनुष्यैस्-

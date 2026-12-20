@@ -3,7 +3,7 @@ title = "शुक्रवार-शुक्ल-प्रदोष-व्र�
 id = "zukravAra-zukla-pradOSa-vratam"
 id_display = "śukravāra-śukla-pradoṣa-vratam"
 slug = "zukravara-zukla-pradosa-vratam"
-source_path = "time_focus/monthly/pradoSha/description_only/zukravAra-zukla-pradOSa-vratam.toml"
+source_path = "time_focus/monthly/pradoSha/description_only/zukravAra-zukla-pradOSa-vratam.md"
 tags = ["MonthlyVratam", "PradoshaVratam", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

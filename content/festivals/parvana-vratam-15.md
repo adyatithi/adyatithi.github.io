@@ -3,7 +3,7 @@ title = "पार्वणव्रतम् पूर्णिमायाम�
 id = "pArvaNa-vratam_15"
 id_display = "pārvaṇa-vratam 15"
 slug = "parvana-vratam-15"
-source_path = "gRhya/general/relative_event/sthAlIpAkaH_16/offset__-1/pArvaNa-vratam_15.toml"
+source_path = "gRhya/general/relative_event/sthAlIpAkaH_16/offset__-1/pArvaNa-vratam_15.md"
 tags = ["LessCommonFestivals"]
 category = ["Gṛhya Rites"]
 

@@ -3,7 +3,7 @@ title = "दर्शेष्टिः"
 id = "darsheShTiH"
 id_display = "darshèṣhṭiḥ"
 slug = "darsheshtih"
-source_path = "gRhya/general/description_only/darsheShTiH.toml"
+source_path = "gRhya/general/description_only/darsheShTiH.md"
 tags = ["MonthlyFestivals", "LessCommonFestivals"]
 category = ["Gṛhya Rites"]
 

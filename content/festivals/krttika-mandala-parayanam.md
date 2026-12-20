@@ -3,7 +3,7 @@ title = "कृत्तिका-मण्डल-पारायणम्"
 id = "kRttikA-maNDala-pArAyaNam"
 id_display = "kṛttikā-maṇḍala-pārāyaṇam"
 slug = "krttika-mandala-parayanam"
-source_path = "time_focus/misc/description_only/kRttikA-maNDala-pArAyaNam.toml"
+source_path = "time_focus/misc/description_only/kRttikA-maNDala-pArAyaNam.md"
 tags = ["SpecialPeriod", "CommonFestivals"]
 category = ["Calendrical Specials"]
 

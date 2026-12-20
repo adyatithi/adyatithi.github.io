@@ -3,7 +3,7 @@ title = "सोम-प्रदोष-व्रतम्"
 id = "sOma-pradOSa-vratam"
 id_display = "soma-pradoṣa-vratam"
 slug = "soma-pradosa-vratam"
-source_path = "time_focus/monthly/pradoSha/description_only/sOma-pradOSa-vratam.toml"
+source_path = "time_focus/monthly/pradoSha/description_only/sOma-pradOSa-vratam.md"
 tags = ["MonthlyVratam", "PradoshaVratam", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

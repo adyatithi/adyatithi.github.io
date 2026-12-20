@@ -3,7 +3,7 @@ title = "बुधाष्टमी"
 id = "budhASTamI"
 id_display = "budhāṣṭamī"
 slug = "budhastami"
-source_path = "time_focus/tithi-vara-combinations/description_only/budhASTamI.toml"
+source_path = "time_focus/tithi-vara-combinations/description_only/budhASTamI.md"
 tags = ["RareDays", "Combinations"]
 category = ["Calendrical Specials"]
 

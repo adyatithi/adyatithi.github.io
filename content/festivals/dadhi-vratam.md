@@ -3,7 +3,7 @@ title = "दधि-व्रतम्"
 id = "dadhi-vratam"
 id_display = "dadhi-vratam"
 slug = "dadhi-vratam"
-source_path = "general/description_only/dadhi-vratam.toml"
+source_path = "general/description_only/dadhi-vratam.md"
 tags = ["Vratam", "SpecialPeriod", "CommonFestivals"]
 category = ["General Observances"]
 

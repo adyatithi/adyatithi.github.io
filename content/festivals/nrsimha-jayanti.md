@@ -3,7 +3,7 @@ title = "नृसिंह-जयन्ती"
 id = "nRsiMha~jayantI"
 id_display = "nṛsiṃha jayantī"
 slug = "nrsimha-jayanti"
-source_path = "devatA/vaiShNava/lunar_month/tithi/02/14/nRsiMha~jayantI.toml"
+source_path = "devatA/vaiShNava/lunar_month/tithi/02/14/nRsiMha~jayantI.md"
 tags = ["Dashavataram", "CommonFestivals"]
 devata = ["Vaiṣṇava"]
 month = ["02. Vaiśākha"]
@@ -12,8 +12,8 @@ category = ["Devatā Observances"]
 kaala = "सूर्यास्तमयः"
 priority_rule = "paraviddha"
 timing_summary = "Vaiśākha (वैशाख) māsa, Śukla Pakṣa Caturdaśī, at सूर्यास्तमयः"
-"references" = ["Vaidyanatha Dikshitiyam (SVR) p.62"]
-sources = ["Smṛtimuktāphala (Vaidyanātha Dīkṣita)"]
+"references" = ["Vaidyanatha Dikshitiyam (SVR) p.62", "Smriti Kaustubham p.114-115"]
+sources = ["Smṛtimuktāphala (Vaidyanātha Dīkṣita)", "Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''
 सत्यं विधातुं निजभृत्यभाषितं
@@ -25,6 +25,28 @@ shlokas = '''
 उद्बभूवासुरद्वेषी नृसिंहो भक्तवत्सलः॥
 अवतारदिने पुण्ये हरिमुद्दिश्य भक्तितः।
 उपवासादि यत् किञ्चित्तदानन्त्याय कल्पते॥
+
+वाराहे—
+वैशाखस्य सिते पक्षे चतुर्दश्यां महातिथौ।
+जयन्ती तत्र कर्तव्या नृसिंहस्य द्विजोत्तमैः॥
+
+नृसिंहपुराणे—
+भूतायां शुक्लपक्षे च वैशाखे तु निशामुखे।
+वायुभं यदि लभ्येत सोपोष्या सा महाफला॥
+(निशामुखं सायंसन्ध्याकालः। वायुभं स्वाती।)
+
+अनङ्गेन समायुक्ता नोपोष्या सा चतुर्दशी।
+पूर्णायुक्तां तु तां कुर्यान्नरसिंहस्य तुष्टये॥
+
+सङ्कल्प-मन्त्रः—
+उपोष्येऽहं नारसिंह भुक्तिमुक्तिफलप्रद।
+शरणं त्वां प्रपन्नोऽस्मि भक्तिं मे नृहरे दिश॥
+
+अर्घ्य-मन्त्रः—
+हिरण्याक्षवधार्थाय [?] भूभारोत्तारणाय च।
+परित्राणाय साधूनां जातो विष्णुर्नृकेसरी।
+गृहाणार्घ्यं मया दत्तं सलक्ष्मीनृहरे स्वयम्॥
+—स्मृतिकौस्तुभे
 '''
 
 description_en = '''

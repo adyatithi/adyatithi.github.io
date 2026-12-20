@@ -3,7 +3,7 @@ title = "सायन-वैधृतिः"
 id = "sAyana-vaidhRtiH"
 id_display = "sāyana-vaidhṛtiḥ"
 slug = "sayana-vaidhrtih"
-source_path = "time_focus/misc_combinations/description_only/sAyana-vaidhRtiH.toml"
+source_path = "time_focus/misc_combinations/description_only/sAyana-vaidhRtiH.md"
 tags = ["Combinations", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

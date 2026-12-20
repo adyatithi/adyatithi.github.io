@@ -3,7 +3,7 @@ title = "कृत्तिका-मण्डल-पारायण-समा�
 id = "kRttikA-maNDala-pArAyaNa-samApanam"
 id_display = "kṛttikā-maṇḍala-pārāyaṇa-samāpanam"
 slug = "krttika-mandala-parayana-samapanam"
-source_path = "time_focus/misc/relative_event/kRttikA-maNDala-pArAyaNa-ArambhaH/offset__47/kRttikA-maNDala-pArAyaNa-samApanam.toml"
+source_path = "time_focus/misc/relative_event/kRttikA-maNDala-pArAyaNa-ArambhaH/offset__47/kRttikA-maNDala-pArAyaNa-samApanam.md"
 tags = ["SpecialPeriodEnd", "CommonFestivals"]
 category = ["Calendrical Specials"]
 

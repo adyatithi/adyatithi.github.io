@@ -3,7 +3,7 @@ title = "पद्मक-योगः"
 id = "padmaka-yOgaH-2"
 id_display = "padmaka-yogaḥ-2"
 slug = "padmaka-yogah-2"
-source_path = "time_focus/special-tithis/description_only/padmaka-yOgaH-2.toml"
+source_path = "time_focus/special-tithis/description_only/padmaka-yOgaH-2.md"
 tags = ["RareDays", "Combinations"]
 category = ["Calendrical Specials"]
 

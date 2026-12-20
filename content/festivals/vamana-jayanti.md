@@ -3,7 +3,7 @@ title = "वामन-जयन्ती"
 id = "vAmana~jayantI"
 id_display = "vāmana jayantī"
 slug = "vamana-jayanti"
-source_path = "devatA/vaiShNava/lunar_month/tithi/06/12/vAmana~jayantI.toml"
+source_path = "devatA/vaiShNava/lunar_month/tithi/06/12/vAmana~jayantI.md"
 tags = ["Dashavataram", "CommonFestivals"]
 devata = ["Vaiṣṇava"]
 month = ["06. Bhādrapada"]
@@ -12,8 +12,8 @@ category = ["Devatā Observances"]
 kaala = "मध्याह्नः"
 priority_rule = "puurvaviddha"
 timing_summary = "Bhādrapada (भाद्रपद) māsa, Śukla Pakṣa Dvādaśī, at मध्याह्नः"
-"references" = ["Vaidyanatha Dikshitiyam (SVR) p.62"]
-sources = ["Smṛtimuktāphala (Vaidyanātha Dīkṣita)"]
+"references" = ["Vaidyanatha Dikshitiyam (SVR) p.62", "Vrataraja"]
+sources = ["Smṛtimuktāphala (Vaidyanātha Dīkṣita)", "Vratarāja"]
 
 shlokas = '''
 मासि भाद्रपदे शुक्लद्वादश्यां वामनो विभुः।
@@ -44,6 +44,13 @@ shlokas = '''
 द्वादश्यां सवितातिष्ठन्मध्यन्दिनगतो नृप।
 विजयानाम सा प्रोक्ता यस्यां जन्म विदुर्हरेः॥६॥
 —श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां अष्टमस्कन्धे अष्टादशोऽध्यायः॥
+श्रवणैकादश्यां वामनावतारः—
+भाद्रपदे श्रवणैकादश्यां मध्याह्ने वामनावतारः।
+श्रवणयुक्तशुक्लैकादश्यलाभे तु दशमीविद्धापि श्रवणयुता ग्राह्या॥
+तथा च मदनरत्ने वह्निपुराणे—
+दशम्येकादशी यत्र सा नोपोष्या भवेत्तिथिः।
+श्रवणेन तु संयुक्ता सोपोष्या सर्वकामदा॥
+—व्रतराजे
 '''
 
 description_en = '''

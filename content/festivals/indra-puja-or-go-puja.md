@@ -3,7 +3,7 @@ title = "इन्द्र-पूजा/गो-पूजा"
 id = "indra-pUjA_or_gO-pUjA"
 id_display = "indra-pūjā òr go-pūjā"
 slug = "indra-puja-or-go-puja"
-source_path = "general/relative_event/makara-saGkramaNa-puNyakAlaH/offset__01/indra-pUjA_or_gO-pUjA.toml"
+source_path = "general/relative_event/makara-saGkramaNa-puNyakAlaH/offset__01/indra-pUjA_or_gO-pUjA.md"
 tags = ["SpecialPuja", "LessCommonFestivals"]
 category = ["General Observances"]
 

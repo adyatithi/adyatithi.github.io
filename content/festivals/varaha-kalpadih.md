@@ -3,7 +3,7 @@ title = "वराह-कल्पादिः"
 id = "varAha-kalpAdiH"
 id_display = "varāha-kalpādiḥ"
 slug = "varaha-kalpadih"
-source_path = "time_focus/kalpAdiH/lunar_month/tithi/11/13/varAha-kalpAdiH.toml"
+source_path = "time_focus/kalpAdiH/lunar_month/tithi/11/13/varAha-kalpAdiH.md"
 tags = ["KalpadiDays", "LessCommonFestivals"]
 month = ["11. Māgha"]
 tithi = ["Trayodaśī"]
@@ -11,7 +11,7 @@ category = ["Calendrical Specials"]
 kaala = "अपराह्णः"
 priority_rule = "vyaapti"
 timing_summary = "Māgha (माघ) māsa, Śukla Pakṣa Trayodaśī, at अपराह्णः"
-"references" = ["Smriti Kaustubham p.87--88"]
+"references" = ["Smriti Kaustubham p.87-88"]
 sources = ["Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''

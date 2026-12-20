@@ -3,7 +3,7 @@ title = "garbhoṭṭam-muḍivu"
 id = "garbhOTTam-muDivu"
 id_display = "garbhoṭṭam-muḍivu"
 slug = "garbhottam-mudivu"
-source_path = "tamil/description_only/garbhOTTam-muDivu.toml"
+source_path = "tamil/description_only/garbhOTTam-muDivu.md"
 tags = ["LessCommonFestivals"]
 category = ["Tamil Traditions"]
 

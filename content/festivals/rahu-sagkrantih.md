@@ -3,7 +3,7 @@ title = "राहु-सङ्क्रान्तिः"
 id = "rAhu-saGkrAntiH"
 id_display = "rāhu-saṅkrāntiḥ"
 slug = "rahu-sagkrantih"
-source_path = "time_focus/sankrAnti/description_only/rAhu-saGkrAntiH.toml"
+source_path = "time_focus/sankrAnti/description_only/rAhu-saGkrAntiH.md"
 tags = ["GrahaSankranti", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
 

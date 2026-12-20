@@ -3,7 +3,7 @@ title = "आयुध-पूजा"
 id = "Ayudha~pUjA"
 id_display = "āyudha pūjā"
 slug = "ayudha-puja"
-source_path = "general/relative_event/zarannavarAtra-ArambhaH/offset__08/Ayudha~pUjA.toml"
+source_path = "general/relative_event/zarannavarAtra-ArambhaH/offset__08/Ayudha~pUjA.md"
 tags = ["CommonFestivals"]
 category = ["General Observances"]
 

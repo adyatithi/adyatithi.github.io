@@ -3,7 +3,7 @@ title = "सायन-सङ्क्रमण-दिन-अपराह्ण-�
 id = "sAyana-saGkramaNa-dina-aparAhNa-puNyakAlaH"
 id_display = "sāyana-saṅkramaṇa-dina-aparāhṇa-puṇyakālaḥ"
 slug = "sayana-sagkramana-dina-aparahna-punyakalah"
-source_path = "time_focus/sankrAnti/description_only/sAyana-saGkramaNa-dina-aparAhNa-puNyakAlaH.toml"
+source_path = "time_focus/sankrAnti/description_only/sAyana-saGkramaNa-dina-aparAhNa-puNyakAlaH.md"
 tags = ["SunSankranti", "CommonFestivals"]
 category = ["Calendrical Specials"]
 
@@ -18,7 +18,7 @@ shlokas = '''
 '''
 
 description_en = '''
-When the transit of the Sun (`saGkrAnti`) happens in the second half of the day (`aparAhNa`) and before midnight, the second half of the day form a `puNyakAla` for various observances. In addition to 16 ghatikas on either side of the transition, and specific `puNyakAlas` like `SaDazIti`, `viSNupadI` etc., this is also useful, especially in cases where the other `puNyakAlas` are inconvenient for appropriate performance of rituals such as `snAna`, `dAna`, `tarpaNa`, etc. 
+When the transit of the Sun (`saGkrAnti`) happens in the second half of the day (`aparAhNa`) and before midnight, the second half of the day form a `puNyakAla` for various observances. In addition to 16 ghatikas on either side of the transition, and specific `puNyakAlas` like `SaDazIti`, `viSNupadI` etc., this is also useful, especially in cases where the other `puNyakAlas` are inconvenient for appropriate performance of rituals such as `snAna`, `dAna`, `tarpaNa`, etc.
 
 While the `nirayana` `puNyakAla`-s are well known, marked by the transit of the Sun into various `rAzI`-s (which confer the name to the corresponding `saura` month), there are also `ayana`-s and `sAyana` `saGkramaNa`-s, which mark the position of the Sun above the Northern or Southern parts of the Earth. These determine the `Rtu`-s, and also the very famous `uttarAyaNa` and `dakSinAyana` (movement of the Sun towards North or South, respectively). While these two types of `puNyakAla`-s (`sAyana` and `nirayana`) coincided millennia ago, there has been a gradual precession of the equinoxes, owing to the nature of the Earth's rotation, causing the `sAyana` `saGkramaNa`-s to happen about 24 days before the `nirayana` `saGkramaNa`-s. In that era, `uttarAyaNa` coincided with `makara-saGkramaNa` and `dakSinAyana` coincided with `karkaTaka-saGkramaNa`, and the `mEsa` and `tulA` `saGkramaNa`-s corresponded to the equinoxes, when the Sun rises direct East (and sets direct West).
 

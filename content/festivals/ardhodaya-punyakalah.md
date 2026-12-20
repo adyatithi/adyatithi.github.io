@@ -3,7 +3,7 @@ title = "अर्धोदय-पुण्यकालः"
 id = "ardhOdaya-puNyakAlaH"
 id_display = "ardhodaya-puṇyakālaḥ"
 slug = "ardhodaya-punyakalah"
-source_path = "time_focus/special-tithis/description_only/ardhOdaya-puNyakAlaH.toml"
+source_path = "time_focus/special-tithis/description_only/ardhOdaya-puNyakAlaH.md"
 tags = ["RareDays", "Combinations"]
 category = ["Calendrical Specials"]
 
@@ -13,7 +13,7 @@ shlokas = '''
 अमाऽर्कपातश्रवणैर्युता चेत्पौषमाघयोः।
 अर्धोदयः स विज्ञेयः कोटिसूर्यग्रहैः समः॥
 तथा हि तिथितत्त्वचिन्तामणिधृतवचनम्—
-दिवैव योगशस्तोऽयं न तु रात्रौ कदाचन। इति 
+दिवैव योगशस्तोऽयं न तु रात्रौ कदाचन। इति
 फलमाह—
 अर्धोदये तु सम्प्राप्ते सर्वं गङ्गासमं जलम्।
 शुद्धात्मानो द्विजाः सर्वे भवेयुर्ब्रह्मसन्निभाः।

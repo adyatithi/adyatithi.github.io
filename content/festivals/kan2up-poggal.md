@@ -3,7 +3,7 @@ title = "kaṉup pòṅgal"
 id = "kan2up~poGgal"
 id_display = "kaṉup pòṅgal"
 slug = "kan2up-poggal"
-source_path = "tamil/relative_event/makara-saGkramaNa-puNyakAlaH/offset__01/kan2up~poGgal.toml"
+source_path = "tamil/relative_event/makara-saGkramaNa-puNyakAlaH/offset__01/kan2up~poGgal.md"
 tags = ["CommonFestivals"]
 category = ["Tamil Traditions"]
 

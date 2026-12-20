@@ -3,12 +3,14 @@ title = "कपिल-षष्ठी"
 id = "kapila-SaSThI"
 id_display = "kapila-ṣaṣṭhī"
 slug = "kapila-sasthi"
-source_path = "general/lunar_month/tithi/06/21/kapila-SaSThI.toml"
+source_path = "general/lunar_month/tithi/06/21/kapila-SaSThI.md"
 tags = ["SpecialPuja", "LessCommonFestivals"]
 month = ["06. Bhādrapada"]
 tithi = ["Ṣaṣṭhī"]
 category = ["General Observances"]
 timing_summary = "Bhādrapada (भाद्रपद) māsa, Kṛṣṇa Pakṣa Ṣaṣṭhī"
+"references" = ["Smriti Kaustubham p.287"]
+sources = ["Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''
 प्रभाकर नमस्तुभ्यं संसारान्मां समुद्धर।

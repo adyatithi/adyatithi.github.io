@@ -3,7 +3,7 @@ title = "मन्वादिः-(दक्षः-[९])"
 id = "manvAdiH~(dakSaH~[9])"
 id_display = "manvādiḥ (dakṣaḥ [9])"
 slug = "manvadih-daksah-9"
-source_path = "time_focus/manvAdiH/lunar_month/tithi/05/23/manvAdiH~(dakSaH~[9]).toml"
+source_path = "time_focus/manvAdiH/lunar_month/tithi/05/23/manvAdiH~(dakSaH~[9]).md"
 tags = ["ManvadiDays", "LessCommonFestivals"]
 month = ["05. Śrāvaṇa"]
 tithi = ["Aṣṭamī"]
@@ -31,7 +31,7 @@ shlokas = '''
 कृतं श्राद्धं विधानेन मन्वादिषु युगादिषु॥
 हायनानि द्विसाहस्रं पितॄणां तृप्तिदं भवेत्।
 आसु स्नानं जपो होमः पुण्यानन्त्याय कल्पते॥
-महाभारतेऽपि— 
+महाभारतेऽपि—
 या मन्वाद्या युगाद्याश्च तिथयस्तासु मानवः।
 स्नात्वा भुक्त्वा च दत्त्वा च तदनन्तफलं लभेत्॥
 कालादर्शेऽपि—

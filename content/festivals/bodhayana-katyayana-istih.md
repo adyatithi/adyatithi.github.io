@@ -3,7 +3,7 @@ title = "बोधायन-कात्यायन-इष्टिः"
 id = "bOdhAyana-kAtyAyana-iSTiH"
 id_display = "bodhāyana-kātyāyana-iṣṭiḥ"
 slug = "bodhayana-katyayana-istih"
-source_path = "general/description_only/bOdhAyana-kAtyAyana-iSTiH.toml"
+source_path = "general/description_only/bOdhAyana-kAtyAyana-iSTiH.md"
 tags = ["RareDays", "Combinations", "SpecialVratam"]
 category = ["General Observances"]
 

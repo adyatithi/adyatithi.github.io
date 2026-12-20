@@ -3,7 +3,7 @@ title = "tiruccèndūr murugaṉ āvaṇit tiruvil̤ā ##7##m nāḻ—cigappu c
 id = "tiruccendUr_murugan2_AvaNit_tiruvizhA_##7##m_nAL—cigappu_cAtti_alaGkAram"
 id_display = "tiruccèndūr murugaṉ āvaṇit tiruvil̤ā ##7##m nāḻ—cigappu cātti alaṅkāram"
 slug = "tiruccendur-murugan2-avanit-tiruvizha-7m-nalcigappu-catti-alagkaram"
-source_path = "temples/Tamil/relative_event/tiruccendUr_AvaNit_tiruvizhA_nir2aivu/offset__-5/tiruccendUr_murugan2_AvaNit_tiruvizhA_##7##m_nAL—cigappu_cAtti_alaGkAram.toml"
+source_path = "temples/Tamil/relative_event/tiruccendUr_AvaNit_tiruvizhA_nir2aivu/offset__-5/tiruccendUr_murugan2_AvaNit_tiruvizhA_##7##m_nAL—cigappu_cAtti_alaGkAram.md"
 tags = ["TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

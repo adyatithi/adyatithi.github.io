@@ -3,7 +3,7 @@ title = "परशुराम-जयन्ती (द्रविड-सम्�
 id = "parazurAma~jayantI~2"
 id_display = "paraśurāma jayantī 2"
 slug = "parazurama-jayanti-2"
-source_path = "devatA/vaiShNava/lunar_month/tithi/09/17/parazurAma~jayantI~2.toml"
+source_path = "devatA/vaiShNava/lunar_month/tithi/09/17/parazurAma~jayantI~2.md"
 tags = ["Dashavataram", "LessCommonFestivals"]
 devata = ["Vaiṣṇava"]
 month = ["09. Mārgaśira"]
@@ -15,7 +15,7 @@ timing_summary = "Mārgaśira (मार्गशिर) māsa, Kṛṣṇa Pak�
 sources = ["Smṛtimuktāphala (Vaidyanātha Dīkṣita)"]
 
 shlokas = '''
-मार्गशीर्षे द्वितीयायां कृष्णपक्षे तु भार्गवः। 
+मार्गशीर्षे द्वितीयायां कृष्णपक्षे तु भार्गवः।
 दुष्टक्षत्रियविद्वेषी रामोऽभूत्तापसाग्रणीः।
 अवतारदिने पुण्ये हरिमुद्दिश्य भक्तितः।
 उपवासादि यत् किञ्चित्तदानन्त्याय कल्पते॥

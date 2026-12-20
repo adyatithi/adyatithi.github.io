@@ -3,7 +3,7 @@ title = "सर्वनदी-रजस्वला"
 id = "sarvanadI-rajasvalA~3"
 id_display = "sarvanadī-rajasvalā 3"
 slug = "sarvanadi-rajasvala-3"
-source_path = "devatA/nadI/sidereal_solar_month/day/04/03/sarvanadI-rajasvalA~3.toml"
+source_path = "devatA/nadI/sidereal_solar_month/day/04/03/sarvanadI-rajasvalA~3.md"
 tags = ["CommonFestivals"]
 devata = ["Nadī (River)"]
 rashi = ["04. Karka"]
@@ -56,7 +56,7 @@ shlokas = '''
 उपाकर्मणि चोत्सर्गे प्रेतस्नाने तथैव च।
 चन्द्रसूर्यग्रहे चैव रजोदोषो न विद्यते॥
 महदम्बुसमं वाऽपि यदि तिष्ठेत् पुरातनम्।
-नवाम्बु मिश्रितं तेन न दुष्टमिति सूरयः॥ 
+नवाम्बु मिश्रितं तेन न दुष्टमिति सूरयः॥
 व्याघ्रपादः—
 अभावे कूपवापीनामनपायिपयोभृताम्।
 रजोदुष्टेऽपि पयसि ग्रामभोगो न दुष्यति॥

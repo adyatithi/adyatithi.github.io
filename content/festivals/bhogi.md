@@ -3,7 +3,7 @@ title = "bhogi"
 id = "bhOgi"
 id_display = "bhogi"
 slug = "bhogi"
-source_path = "tamil/relative_event/makara-saGkramaNa-puNyakAlaH/offset__-1/bhOgi.toml"
+source_path = "tamil/relative_event/makara-saGkramaNa-puNyakAlaH/offset__-1/bhOgi.md"
 tags = ["CommonFestivals"]
 category = ["Tamil Traditions"]
 

@@ -3,7 +3,7 @@ title = "वसन्त-पञ्चमी/श्री-पञ्चमी/म�
 id = "vasanta-zrI-paJcamI"
 id_display = "vasanta-śrī-pañcamī"
 slug = "vasanta-zri-pajcami"
-source_path = "devatA/vaiShNava/lunar_month/tithi/11/05/vasanta-zrI-paJcamI.toml"
+source_path = "devatA/vaiShNava/lunar_month/tithi/11/05/vasanta-zrI-paJcamI.md"
 tags = ["SpecialPuja", "LessCommonFestivals"]
 devata = ["Vaiṣṇava"]
 month = ["11. Māgha"]
@@ -11,8 +11,8 @@ tithi = ["Pañcamī"]
 category = ["Devatā Observances"]
 kaala = "मध्याह्नः"
 timing_summary = "Māgha (माघ) māsa, Śukla Pakṣa Pañcamī, at मध्याह्नः"
-"references" = ["Smriti Kaustubham 479, Purushartha Chintamani"]
-sources = ["Smṛtikaustubha (Anantadeva)"]
+"references" = ["Smriti Kaustubham p.479", "Purushartha Chintamani"]
+sources = ["Smṛtikaustubha (Anantadeva)", "Puruṣārthacintāmaṇi"]
 
 shlokas = '''
 माघमासे नृपश्रेष्ठ शुक्लायां पञ्चमीतिथौ।

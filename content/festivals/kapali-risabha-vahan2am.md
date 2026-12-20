@@ -3,7 +3,7 @@ title = "कपालि-वृषभ-वाहनम्"
 id = "kapAlI_riSabha_vAhan2am"
 id_display = "kapālī riṣabha vāhaṉam"
 slug = "kapali-risabha-vahan2am"
-source_path = "temples/Tamil/relative_event/kar2pagAmbAL–kapAlIzvarar_tirukkalyANam/offset__-5/kapAlI_riSabha_vAhan2am.toml"
+source_path = "temples/Tamil/relative_event/kar2pagAmbAL–kapAlIzvarar_tirukkalyANam/offset__-5/kapAlI_riSabha_vAhan2am.md"
 tags = ["TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

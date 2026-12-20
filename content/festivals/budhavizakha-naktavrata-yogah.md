@@ -3,7 +3,7 @@ title = "बुधविशाखा-नक्तव्रत-योगः"
 id = "budhavizAkhA-naktavrata-yOgaH"
 id_display = "budhaviśākhā-naktavrata-yogaḥ"
 slug = "budhavizakha-naktavrata-yogah"
-source_path = "time_focus/nakta-vrata-yoga/description_only/budhavizAkhA-naktavrata-yOgaH.toml"
+source_path = "time_focus/nakta-vrata-yoga/description_only/budhavizAkhA-naktavrata-yOgaH.md"
 tags = ["RareDays", "Combinations", "NaktaVrataYogaDays"]
 category = ["Calendrical Specials"]
 

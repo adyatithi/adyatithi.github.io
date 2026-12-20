@@ -3,7 +3,7 @@ title = "वृषभ-रवि-सङ्क्रमण-विष्णुप�
 id = "vRSabha-ravi-saGkramaNa-viSNupadI-puNyakAlaH"
 id_display = "vṛṣabha-ravi-saṅkramaṇa-viṣṇupadī-puṇyakālaḥ"
 slug = "vrsabha-ravi-sagkramana-visnupadi-punyakalah"
-source_path = "time_focus/sankrAnti/description_only/vRSabha-ravi-saGkramaNa-viSNupadI-puNyakAlaH.toml"
+source_path = "time_focus/sankrAnti/description_only/vRSabha-ravi-saGkramaNa-viSNupadI-puNyakAlaH.md"
 tags = ["SunSankranti", "CommonFestivals"]
 category = ["Calendrical Specials"]
 "references" = ["Smriti Muktaphalam SVR p. 267"]
@@ -11,7 +11,7 @@ sources = ["Smṛtimuktāphala (Vaidyanātha Dīkṣita)"]
 
 shlokas = '''
 वृषसङ्क्रमणे दानं गवां प्रोक्तं तथैवच॥
-—स्मृतिकौस्तुभे 
+—स्मृतिकौस्तुभे
 सङ्क्रान्तिस्नानाकरणे प्रत्यवायमाह शातातपः—
 सूर्यसङ्क्रमणे पुण्ये न स्नायाद्यदि मानवः।
 सप्तजन्मसु रोगी स्याद् दुःखभागी च जायते॥

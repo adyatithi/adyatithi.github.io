@@ -3,10 +3,10 @@ title = "शयन-एकादशी"
 id = "zayana-EkAdazI"
 id_display = "śayana-ekādaśī"
 slug = "zayana-ekadazi"
-source_path = "time_focus/monthly/ekAdashI/description_only/zayana-EkAdazI.toml"
+source_path = "time_focus/monthly/ekAdashI/description_only/zayana-EkAdazI.md"
 tags = ["MonthlyVratam", "EkadashiVratam", "LessCommonFestivals"]
 category = ["Calendrical Specials"]
-"references" = ["Smriti Kaustubham p.138-9"]
+"references" = ["Smriti Kaustubham p.138-139"]
 sources = ["Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''
@@ -18,7 +18,7 @@ shlokas = '''
 ताम्रारकूटसहितैस्तथा चित्रपटेषु वा।
 लक्ष्म्या उत्सङ्गहस्ते च विन्यस्तचरणाम्बुजा॥
 [लक्षम्या स्वहस्तविन्यस्तमनोज्ञचरणाम्बुजा। इत्यपि पाठः।]
-[उत्सङ्गहस्ते उत्सङ्गस्थितहस्ते।] 
+[उत्सङ्गहस्ते उत्सङ्गस्थितहस्ते।]
 नानाविधोपकरणैः पूज्या च विधिपूर्वकम्।
 उपवासश्च कर्तव्यो रात्रौ जागरणं तथा।
 तस्यां रात्र्यां व्यतीतायां द्वादश्यां पूजयेत् तथा।

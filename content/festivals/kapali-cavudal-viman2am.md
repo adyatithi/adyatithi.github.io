@@ -3,7 +3,7 @@ title = "kapālī cavuḍal vimāṉam"
 id = "kapAlI_cavuDal_vimAn2am"
 id_display = "kapālī cavuḍal vimāṉam"
 slug = "kapali-cavudal-viman2am"
-source_path = "temples/Tamil/relative_event/kar2pagAmbAL–kapAlIzvarar_tirukkalyANam/offset__-5/kapAlI_cavuDal_vimAn2am.toml"
+source_path = "temples/Tamil/relative_event/kar2pagAmbAL–kapAlIzvarar_tirukkalyANam/offset__-5/kapAlI_cavuDal_vimAn2am.md"
 tags = ["TamilnaduTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

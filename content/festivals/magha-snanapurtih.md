@@ -3,7 +3,7 @@ title = "माघ-स्नानपूर्तिः"
 id = "mAgha-snAnapUrtiH"
 id_display = "māgha-snānapūrtiḥ"
 slug = "magha-snanapurtih"
-source_path = "time_focus/misc/lunar_month/tithi/11/30/mAgha-snAnapUrtiH.toml"
+source_path = "time_focus/misc/lunar_month/tithi/11/30/mAgha-snAnapUrtiH.md"
 tags = ["SpecialSnanam", "LessCommonFestivals"]
 month = ["11. Māgha"]
 tithi = ["Amāvāsyā"]
@@ -12,7 +12,7 @@ timing_summary = "Māgha (माघ) māsa, Kṛṣṇa Pakṣa Amāvāsyā"
 "references" = ["Narada Puranam"]
 sources = ["Nārada Purāṇa"]
 
-shlokas = '''
+shlokas = """
 देवैस्तेजः परिक्षिप्तं माघमासे स्वकं जले।
 तस्माज्जलं माघमासे पावनं हि विशेषतः॥
 —नारदमहापुराणे उत्तरार्धे ३१.१०
@@ -45,7 +45,30 @@ shlokas = '''
 प्रार्थना—
 दिवाकर जगन्नाथ प्रभाकर नमोस्तु ते।
 परिपूर्णं कुरुष्वेदं माघस्नानं महाव्रतम्॥
-'''
+
+स्नानमन्त्रः—
+मकरस्थे रवौ माघे गोविंदाच्युत माधवः।
+स्नानेनानेन मे देव यथोक्तफलदो भव॥
+इमं मंत्रं समुच्चार्य स्नायान्मौनं समाश्रितः।
+—नारदमहापुराणे उत्तरार्धे ६३.१३-१४
+
+माघे मासि रटन्त्यापः किञ्चिदभ्युदिते रवौ।
+ब्रह्मघ्नमपि चाण्डालं कं पतन्तं पुनीमहे॥
+\u002B++(Quoted in the Śabdakalpadruma from Tithitattva. Some sources read माघमासे रटन्त्यापः… ब्रह्मघ्नं वा सुरापं वा कं पतन्तं पुनीमहे॥)+++
+
+दुःख दारिद्र्य नाशाय श्री विष्णोः तोषनाय च।
+प्रातः स्नानं करोम्यद्य माघे पापविनाशनम्॥
+कृष्णाच्युत निमज्जामि प्रभातेऽस्मिन् शुभोदके।
+अनेन माघस्नानेन सुप्रीतो मां समुद्धर॥
+\u002B++(Source not traced; current in various sources.)+++
+
+त्रिवेण्यर्घ्यम्—
+गंगायमुनयोः मध्ये यत्र गुप्ता सरस्वती।
+त्रैलोक्यवन्दिते देवि त्रिवेणि अर्घ्यं ददामि ते॥
+त्रिवेण्यै नमः इदमर्घ्यम्।
+\u002B++(Source not traced; current in various sources.)+++
+\u002B++(For snAna at prayAga.)+++
+"""
 
 [names]
 sa = ["माघ-स्नानपूर्तिः"]

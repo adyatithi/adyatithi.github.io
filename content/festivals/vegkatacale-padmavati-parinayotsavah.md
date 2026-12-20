@@ -3,7 +3,7 @@ title = "वेङ्कटाचले पद्मावती-परिणय
 id = "vEGkaTAcalE_padmAvatI-pariNayOtsavaH"
 id_display = "veṅkaṭācale padmāvatī-pariṇayotsavaḥ"
 slug = "vegkatacale-padmavati-parinayotsavah"
-source_path = "temples/venkaTAchala/description_only/vEGkaTAcalE_padmAvatI-pariNayOtsavaH.toml"
+source_path = "temples/venkaTAchala/description_only/vEGkaTAcalE_padmAvatI-pariNayOtsavaH.md"
 tags = ["AndhraTempleFestivals", "LessCommonFestivals", "TempleFestivals"]
 category = ["Temple Festivals"]
 

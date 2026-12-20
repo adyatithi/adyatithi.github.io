@@ -3,14 +3,14 @@ title = "हय-पूजा"
 id = "haya-pUjA"
 id_display = "haya-pūjā"
 slug = "haya-puja"
-source_path = "devatA/misc-fauna/lunar_month/tithi/01/05/haya-pUjA.toml"
+source_path = "devatA/misc-fauna/lunar_month/tithi/01/05/haya-pUjA.md"
 tags = ["LessCommonFestivals"]
 devata = ["Fauna"]
 month = ["01. Caitra"]
 tithi = ["Pañcamī"]
 category = ["Devatā Observances"]
 timing_summary = "Caitra (चैत्र) māsa, Śukla Pakṣa Pañcamī"
-"references" = ["Smriti Kaustubham p.92--93"]
+"references" = ["Smriti Kaustubham p.92-93"]
 sources = ["Smṛtikaustubha (Anantadeva)"]
 
 shlokas = '''
@@ -25,13 +25,13 @@ shlokas = '''
 सिद्धपूर्वश्च बदरीपर्णाशश्च महायशाः॥
 ब्रह्मचारी रतिगुणः सुपर्णोऽतिबलस्तथा।
 विश्वावसुः सुरेन्द्रश्च गन्धर्वोऽतिपराक्रमः॥
-इत्येते पूजनीयास्तु गन्धैरुच्चावचैस्तथा। 
+इत्येते पूजनीयास्तु गन्धैरुच्चावचैस्तथा।
 मोदकैर्लापिकाभिश्च परमानेन चाक्षतैः॥
 दध्ना गुडेन पयसा शालिपिष्टेन भूरिशः।
 धूपैर्माल्यैस्तथा दीपैर्द्विजानां स्वस्तिवाचनैः॥
 एवं हि पूजिताः सम्यक् तुरगाणां तु बान्धवाः।
 बलमायुः प्रयच्छन्ति सङ्ग्रामेष्वपराजयम्॥
-आरोग्यपरमां पुष्टिं तथैव च विधेयताम्। 
+आरोग्यपरमां पुष्टिं तथैव च विधेयताम्।
 नरो वाऽप्यथवा नारी व्रतमेतत्समाचरेत्॥
 चैत्रस्य शुक्लपञ्चम्यां शुचिः स्नाता उपोषिता।
 प्रभाते पारणं कृत्वा देवविप्रान्प्रपूज्य च।

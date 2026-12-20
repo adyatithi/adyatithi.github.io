@@ -3,7 +3,7 @@ title = "बुद्ध-जयन्ती"
 id = "buddha~jayantI"
 id_display = "buddha jayantī"
 slug = "buddha-jayanti"
-source_path = "devatA/vaiShNava/lunar_month/tithi/07/10/buddha~jayantI.toml"
+source_path = "devatA/vaiShNava/lunar_month/tithi/07/10/buddha~jayantI.md"
 tags = ["Dashavataram", "LessCommonFestivals"]
 devata = ["Vaiṣṇava"]
 month = ["07. Āśvina"]
@@ -21,7 +21,7 @@ shlokas = '''
 —श्रीमद्भागवते महापुराणे पारमहंस्यां संहितायां दशमस्कन्धे चत्वारिंशोऽध्यायः
 श्रीवराह उवाच—
 मत्स्यं कूर्मं वराहं च नरसिंहं च वामनम्॥
-रामं रामं च कृष्णं च बुद्धं चैव च कल्किनम्।  
+रामं रामं च कृष्णं च बुद्धं चैव च कल्किनम्।
 एवं दशावतारांश्च पूजयेद् भक्तिसंयुतः॥२११-६९॥
 —वराह-पुराणम्
 पद्मपुराणे—

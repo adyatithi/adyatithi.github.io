@@ -3,7 +3,7 @@ title = "उमा-महेश्वर-व्रतम्"
 id = "umA-mahEzvara-vratam"
 id_display = "umā-maheśvara-vratam"
 slug = "uma-mahezvara-vratam"
-source_path = "devatA/umA/lunar_month/tithi/06/15/umA-mahEzvara-vratam.toml"
+source_path = "devatA/umA/lunar_month/tithi/06/15/umA-mahEzvara-vratam.md"
 tags = ["SpecialVratam", "CommonFestivals"]
 devata = ["Umā"]
 month = ["06. Bhādrapada"]
@@ -19,7 +19,7 @@ shlokas = '''
 परविद्धा ग्राह्या। तथा चोक्तं भविष्योत्तरे।
 स्कान्दे—
 भाद्रपदशुक्लपूर्णिमायामुमामहेश्वरव्रतं कार्यम्।
-सा पूर्वाह्णव्यापिनी 
+सा पूर्वाह्णव्यापिनी
 नभस्ये पूर्णिमायां तु पूर्वाह्ने च विशेषतः।
 उमामहेश्वरं नाम व्रतं यज्ञफलप्रदम्॥ इति।
 मासि भाद्रपदे शुक्ले पूर्णमास्यामिनोदये।

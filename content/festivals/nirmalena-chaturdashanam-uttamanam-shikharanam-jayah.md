@@ -3,7 +3,7 @@ title = "निर्मलेन चतुर्दशानाम् उत्
 id = "nirmalena_chaturdashAnAm_uttamAnAM_shikharANAM_jayaH"
 id_display = "nirmalèna chaturdashānām uttamānāṃ shikharāṇāṃ jayaḥ"
 slug = "nirmalena-chaturdashanam-uttamanam-shikharanam-jayah"
-source_path = "mahApuruSha/general-indic-tropical/gregorian/day/10/29/nirmalena_chaturdashAnAm_uttamAnAM_shikharANAM_jayaH.toml"
+source_path = "mahApuruSha/general-indic-tropical/gregorian/day/10/29/nirmalena_chaturdashAnAm_uttamAnAM_shikharANAM_jayaH.md"
 tags = ["MahapurushaEvents", "LessCommonFestivals"]
 tradition = ["General"]
 category = ["Mahāpuruṣa Observances"]
@@ -12,8 +12,8 @@ timing_summary = "October 29 (Gregorian calendar)"
 description_en = '''
 On this day, Nirmal Purja climbed all 14 eight-thousanders (mountain peaks above 8,000 metres or 26,000 feet) in a record time of six months and six days with the aid of bottled oxygen.
 
-## Project possible
-With a plan to complete all 14 eight-thousand metre summits in seven months, Purja summited the first mountain on 23 April 2019 and completed the first six-summit phase of his "Project Possible 14/7" on 24 May 2019: Annapurna, Dhaulagiri, Kanchenjunga, Mount Everest, Lhotse and Makalu. He climbed with Sherpas Mingma Gyabu “David” Sherpa, Lakpa Dendi, Geljen Sherpa and Tensi Kasang, amongst other mountaineers. The last five summits were climbed in only 12 days. 
+### Project possible
+With a plan to complete all 14 eight-thousand metre summits in seven months, Purja summited the first mountain on 23 April 2019 and completed the first six-summit phase of his "Project Possible 14/7" on 24 May 2019: Annapurna, Dhaulagiri, Kanchenjunga, Mount Everest, Lhotse and Makalu. He climbed with Sherpas Mingma Gyabu “David” Sherpa, Lakpa Dendi, Geljen Sherpa and Tensi Kasang, amongst other mountaineers. The last five summits were climbed in only 12 days.
 
 He broke his previous Guinness World Record by climbing Mount Everest, Lhotse, and Makalu within 2 days and 30 minutes.
 
