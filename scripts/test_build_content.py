@@ -57,12 +57,12 @@ def test_markdown_entry_gives_the_same_page_as_toml(tmp_path):
 def test_markdown_sections():
     doc = build_content.parse_markdown(
         '+++\nid = "x"\n[timing]\nanga_type = "tithi"\n+++\n\n## Timing\nprose\n\n'
-        "## Description (en)\nLine one.\n\n### A sub-heading\nMore.\n\n"
+        "## Description (en)\nLine one.  \nLine two.\n\n### A sub-heading\nMore.\n\n"
         "## Shlokas\nपङ्क्तिः।  \nअन्या॥  \n\n"
         "## References\n\n### Primary\n- P one\n- P two\n\n### Secondary\n- S one\n\n"
         "## Comments\n- not used\n")
     assert doc["id"] == "x" and doc["timing"]["anga_type"] == "tithi"
-    assert doc["description"]["en"] == "Line one.\n\n### A sub-heading\nMore."
+    assert doc["description"]["en"] == "Line one.  \nLine two.\n\n### A sub-heading\nMore."  # break kept
     assert doc["shlokas"] == "पङ्क्तिः।\nअन्या॥"
     assert doc["references_primary"] == ["P one", "P two"]
     assert doc["references_secondary"] == ["S one"]
