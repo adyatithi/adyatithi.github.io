@@ -10,12 +10,17 @@ tithi = ["Caturdaśī"]
 category = ["General Observances"]
 timing_summary = "Āśvina (आश्विन) māsa, Kṛṣṇa Pakṣa Caturdaśī"
 
-shlokas = '''
+shlokas = """
 दीपोत्सवचतुर्दश्यां कार्यं तु यमतर्पणम्।
 कृष्णाङ्गारचतुर्दश्याम् अपि कार्यं सदैव वा॥
 कृष्णपक्षे चतुर्दश्याम् अङ्गारकदिनं यदा।
 तदा स्नात्वा शुभे तोये कुर्वीत यमतर्पणम्॥
-'''
+
+नरकाय दीपदानम्—
+दत्तो दीपश्चतुर्दश्यां नरकप्रीतये मया।
+चतुर्वर्तिसमायुक्तः सर्वपापापनुत्तये॥
+\u002B++(Source not traced; current in various sources.)+++
+"""
 
 description_en = '''
 Perform Tarpana to Yamadharmaraja (even those with father). `jIvatpitA'pi kurvIta tarpaNaM yamabhISmayOH`

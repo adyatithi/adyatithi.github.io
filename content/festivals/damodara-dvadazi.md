@@ -11,6 +11,11 @@ tithi = ["Dvādaśī"]
 category = ["Devatā Observances"]
 timing_summary = "Śrāvaṇa (श्रावण) māsa, Śukla Pakṣa Dvādaśī"
 
+shlokas = """
+श्रीधरः प्रीयतां मेऽद्य श्रियं पुष्णात्वनुत्तमाम्।
+\u002B++(Source not traced; current in various sources. Compare नारदपुराण पूर्व १२१.२३ «श्रीधरः प्रीयतामिति».)+++
+"""
+
 description_en = '''
 Perform Vishnu Pratima Danam, Sridhara Puja
 '''
